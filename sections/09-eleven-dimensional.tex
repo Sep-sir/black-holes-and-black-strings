@@ -1,0 +1,227 @@
+\section{Eleven-dimensional solutions}
+\subsection{Cubic Lovelock magnetic compensation on a complex-projective times sphere horizon}
+\label{sol:S30}
+The positive-curvature and subsequent negative-curvature members are one historical R108 family. Here the actual cubic angular tensor is anisotropic despite the lower Weyl condition and is balanced by a magnetic three-form. We make no priority claim for the older internal results. For the closest comparisons, see \cite{arXiv1409_1410,arXiv2105_04239,arXiv1804_03130}.
+
+\subsubsection*{Fixed theory and nontrivial horizon}
+In higher-curvature gravity an Einstein horizon is not generally enough to guarantee that the Schwarzschild ansatz solves the full equations. Known nonmaximally symmetric Lovelock black holes impose isotropic Weyl contractions at each order \cite{arXiv1409_1410,arXiv1507_04496}. We test a different mechanism: whether a fixed ordinary three-form source can compensate the anisotropy that arises only at cubic Lovelock order, without designing a Lagrangian or using a thin shell. Take the fixed classical eleven-dimensional theory (not a claimed truncation of eleven-dimensional supergravity)
+\begin{align}
+ I&=\frac1{16\pi G_{11}}\int\sqrt{-g}\left[\sum_{p=0}^3\alpha_p\mathcal L_p
+ -\frac1{2\cdot3!}H_{\mu\nu\rho}H^{\mu\nu\rho}\right],\\
+ \mathcal L_p&=\frac1{2^p}\delta^{\mu_1\cdots\mu_{2p}}_{\nu_1\cdots\nu_{2p}}
+ R^{\nu_1\nu_2}{}_{\mu_1\mu_2}\cdots R^{\nu_{2p-1}\nu_{2p}}{}_{\mu_{2p-1}\mu_{2p}},
+ \quad \alpha_0=-2\Lambda,\quad\alpha_1=1 .
+\end{align}
+The original equations are
+\begin{align}
+ \sum_p\alpha_p\mathcal G^{(p)\mu}{}_\nu&=\frac12 T^\mu{}_\nu,\quad
+ \mathcal G^{(p)\mu}{}_\nu=-\frac1{2^{p+1}}
+ \delta^{\mu\mu_1\cdots\mu_{2p}}_{\nu\nu_1\cdots\nu_{2p}}
+ R^{\nu_1\nu_2}{}_{\mu_1\mu_2}\cdots R^{\nu_{2p-1}\nu_{2p}}{}_{\mu_{2p-1}\mu_{2p}},\\
+ T_{\mu\nu}&=\frac12 H_{\mu ab}H_\nu{}^{ab}-\frac1{12}g_{\mu\nu}H^2,\qquad
+ \dd H=\dd*H=0 .
+\end{align}
+Let $A=\mathbb{CP}^3$ have Fubini--Study metric normalized by $\mathrm{Ric}(g_A)=g_A$ (holomorphic sectional curvature $1/2$), and $B=S^3$ be the round sphere of radius $\sqrt2$ with $\mathrm{Ric}(g_B)=g_B$. Both are compact smooth. The nine-dimensional base $h=g_A\oplus g_B$ is Einstein, $\mathrm{Ric}(h)=h$, but not constant sectional curvature. Set
+\begin{equation}
+ \dd s^2=-f(r)\dd t^2+\frac{\dd r^2}{f(r)}+r^2 h,\quad
+ H=q\,\mathrm{vol}_{g_B}.
+ \label{S30:eq:ansatz}
+\end{equation}
+The actual magnetic flux is $\int_{S^3}H=q\,4\sqrt2\pi^2$; since $\star H$ is proportional to $q r^3\dd t\wedge\dd r\wedge\mathrm{vol}_{g_A}$, the two form equations hold exactly. The local two-form potential can be written (polar coordinate $\chi$ of $S^3$ and unit $S^2$ area form $\omega_2$)
+\begin{equation}
+ B_N=q\sqrt2(\chi-\sin\chi\cos\chi)\omega_2,\qquad
+ B_S=B_N-q\sqrt2\pi\omega_2.
+\end{equation}
+Each patch is smooth at its pole. If the two-form gauge group is compact, the patch difference requires $e\int_{S^3}H/(2\pi)\in\mathbb Z$ for the fixed unit string-worldsheet charge normalization $e$ (no string source is introduced into the spacetime). Classical solutions allow a closed non-exact three-form; if quantized, the fixed coupling and discrete value must be compatible.
+In the physical orthonormal frame $H^2=6q^2/r^6$, and the actual stress has different blocks:
+\begin{equation}
+ T^t{}_t=T^r{}_r=T^A{}_A=-\frac{q^2}{2r^6},\qquad
+ T^B{}_B=+\frac{q^2}{2r^6}.
+ \label{S30:eq:stress}
+\end{equation}
+
+\subsubsection*{Cubic anisotropy and actual magnetic compensation}
+In an orthonormal frame on $\mathbb{CP}^3$, with standard complex structure $J$, the actual Riemann tensor is
+\begin{equation}
+ \hat R_{abcd}^{A}=\frac18
+ (\delta_{ac}\delta_{bd}-\delta_{ad}\delta_{bc}
+ +J_{ac}J_{bd}-J_{ad}J_{bc}+2J_{ab}J_{cd}).
+\end{equation}
+$S^3$ has $\hat R^B_{abcd}=(\delta_{ac}\delta_{bd}-\delta_{ad}\delta_{bc})/2$ and cross-block Riemann vanishes. Direct contraction gives $\hat R_{iabc}\hat R_j{}^{abc}=h_{ij}$ on both factors despite different dimensions. Thus the quadratic Weyl condition holds, but the cubic condition does not follow. Direct original generalized-delta calculation yields the densities and tensors:
+\begin{center}
+\begin{tabular}{cccc}
+\toprule
+$p$ &$\hat{\mathcal L}_p(h)$ &$\hat{\mathcal G}^{(p)A}{}_A$ &$\hat{\mathcal G}^{(p)B}{}_B$\\
+\midrule
+0&1&$-1/2$&$-1/2$\\
+1&9&$-7/2$&$-7/2$\\
+2&54&$-15$&$-15$\\
+3&180&$-27$&$-36$\\
+\bottomrule
+\end{tabular}
+\end{center}
+An independent simple check uses $\hat L_p=\sum_j\binom{p}{j}L_j^A L_{p-j}^B$ on products, with $L_{1,2,3}^A=(6,18,18)$ and $L_{1,2,3}^B=(3,0,0)$. The last $L_3^A$ also follows from $\chi(\mathbb{CP}^3)=4$, volume $256\pi^3/3$ and Chern--Gauss--Bonnet. A block scale variation gives its tensor; e.g. $\hat G^3_A=-180/2+(3\cdot18+2\cdot162)/6=-27$.
+
+For the full metric, angular Riemann is $r^{-2}(\hat R-f\delta)$, mixed normal-angular curvature is $-f_r/(2r)$, and the $(t,r)$ two-plane curvature is $-f_{rr}/2$. The original Lovelock delta structure ensures that every cubic angular contribution containing normal indices, and every term lowered in order by $-f\delta$, uses only intrinsic $\hat{\mathcal G}^{(p)}$ of order below three. Their block differences vanish. The sole nonzero block difference is
+\begin{equation}
+ \mathcal G^{(3)A}{}_A-\mathcal G^{(3)B}{}_B=\frac9{r^6}.
+\end{equation}
+By \eqref{S30:eq:stress}, the original angular equations require precisely
+\begin{equation}
+ q^2=-18\alpha_3,\qquad\alpha_3<0.
+ \label{S30:eq:q}
+\end{equation}
+This is a constraint on the solution's magnetic charge, not a redesign of couplings or separate isotropy of both tensors. It continues to hold even with $\alpha_2\ne0$ because the quadratic block difference vanishes. Below choose a fixed noncritical example with $\alpha_2=0$ to simplify the actual analytic branch.
+
+\subsubsection*{Complete analytic solution and exterior existence proof}
+Define the shifted angular Euler density $L_p(f)=\mathcal L_p(\hat R-f\delta)$. The constant-curvature shift identity of the generalized delta gives
+\begin{equation}
+ L_p(f)=\sum_{j=0}^p\binom{p}{j}\frac{(9-2j)!}{(9-2p)!}
+ (-f)^{p-j}\hat{\mathcal L}_j(h).
+\end{equation}
+The actual time and radial Lovelock equations, including the normal curvatures, become the derivative of a mass function:
+\begin{align}
+ M(r,f)&=\sum_{p=0}^3\frac{\alpha_p r^{10-2p}}{10-2p}\,L_p(f),\\
+ \sum_p\alpha_p\mathcal G^{(p)t}{}_t&=
+ \sum_p\alpha_p\mathcal G^{(p)r}{}_r=-\frac{M'}{2r^9}
+ =-\frac{q^2}{4r^6},\\
+ M(r,f)&=\mu+\frac{q^2r^4}8 .
+ \label{S30:eq:mass}
+\end{align}
+Primes denote total $r$ derivatives. Equation \eqref{S30:eq:mass} together with \eqref{S30:eq:q} already ensures all equations: the Bianchi identity and conservation of the closed magnetic stress impose the weighted angular trace; with the block difference fixed, the trace forces both remaining equations individually. We independently evaluate the actual eleven-dimensional generalized-delta tensors in three arbitrary rational warped-curvature jets $r,f,f_r,f_{rr}$ to verify these identities and the original bulk $\mathcal L_p$, without fitting known solution coefficients.
+
+Choose the following concrete fixed theory (AdS-radius units):
+\begin{equation}
+ \alpha_2=0,\quad \alpha_3=-a=-10^{-5},\quad
+ \Lambda=-\frac{11061}{250},\qquad q^2=\frac9{50000}.
+\end{equation}
+Restoring AdS radius $L$ gives $\alpha_3=-aL^4,\ \Lambda=-11061/(250L^2),\ q^2=18aL^4$. A fixed compact gauge normalization $e=25\sqrt{10}/(3\pi L^2)$ permits exactly unit magnetic flux. With $u=r^{-2}$ and $w=f/r^2$ (again units $L=1$), the original mass equation is
+\begin{align}
+ \mathcal P(w,u)&=c_3 w^3+c_2 w^2+c_1 w+c_0=0,\label{S30:eq:cubic}\\
+ c_3&=15120a,\qquad c_2=-5670 a u,\qquad c_1=-9+810a u^2,\\
+ c_0&=9-15120a+\frac98 u-\left(45a+\frac{q^2}8\right)u^3-\mu u^5.
+\end{align}
+For these fixed parameters, define $p_c=c_1/c_3-c_2^2/(3c_3^2)$ and $q_c=2c_2^3/(27c_3^3)-c_2c_1/(3c_3^2)+c_0/c_3$. The required exact middle Cardano root is
+\begin{align}
+ \vartheta&=\frac13\arccos\left(-\frac{q_c}{2\sqrt{-(p_c/3)^3}}\right),\\
+ f(r)&=r^2\left[2\sqrt{-p_c/3}\cos(\vartheta-2\pi/3)
+ -\frac{c_2}{3c_3}\right].
+ \label{S30:eq:metric}
+\end{align}
+This branch choice requires proof, not an arbitrary complex root. For horizon radius $r_h\ge2/5$ set $u_h=r_h^{-2}$ and $H_0(u)=9-15120a+9u/8-(45a+q^2/8)u^3$, with mass parameter $\mu=H_0(u_h)/u_h^5$. The entire exterior is $0\le u\le u_h\le25/4$. Direct rational bounds give
+\begin{equation}
+ H_0>0,\quad uH'_0-5H_0<0,\qquad
+ \partial_w\mathcal P\Big|_{0\le w\le2}\le-\frac{1099071}{160000}<0,\qquad
+ \mathcal P(2,u)\le-\frac{22203}{80000}<0 .
+\end{equation}
+Hence $\mathcal P(0,u)>0$ for $0<u<u_h$ and there is precisely one root $0<w<2$, with $w=0$ at $u_h$. Since the cubic leading coefficient is positive and this root has negative slope, two additional real roots lie on either side; \eqref{S30:eq:metric} is the genuine middle root and there is no branch singularity, not a real part of a numerical complex branch. Also $\partial_u\mathcal P(0,u_h)<0$, so $f'_h>0$ and the outer horizon is unique. This is a sufficient domain, not a claim of the smallest allowed radius.
+
+At infinity $u=0$ the same root has $w=1$ and is a smooth implicit function, giving ALAdS11 with nonflat boundary $-dt^2+h$ and fixed magnetic source. The effective Newton kinetic normalization on this vacuum is $-\mathcal P_w(1,0)/9=1187/1250>0$ relative to Einstein gravity. This only diagnoses the AdS vacuum graviton, not the characteristics or coupled stability of the whole black hole. The EF chart $v=t+\int dr/f$ gives $-f dv^2+2dvdr+r^2h$, with a nondegenerate metric at the horizon and smooth angular manifold and magnetic patches. Outside, $t$ is globally temporal, and curvature and matter are finite. At infinity $f/r^2$ is analytic in $u$ and curvature approaches AdS. The horizon is compact and simply connected: a black hole, not a black string.
+\subsubsection{Compact negative-curvature member}
+\label{sol:S31}
+This is the corresponding positive-cubic-coupling compact hyperbolic branch, with genuine extremal and nonextremal horizons. It supplements the preceding family, not an additional mechanism.
+
+\subsubsection*{Positive fixed coupling and actual negative-curvature horizon}
+The positive-curvature member of section~\ref{sol:S30} has $\alpha_3<0$. The negative-curvature branch instead allows positive cubic coupling and a complete extremal exterior. Take fixed classical eleven-dimensional gravity, not a claimed M-theory truncation:
+\begin{align}
+ I&=\frac1{16\pi G_{11}}\int\sqrt{-g}\left(R-2\Lambda+\alpha_3\mathcal L_3-\frac{H^2}{12}\right),\\
+ \mathcal L_p&=\frac1{2^p}\delta^{\mu_1\cdots\mu_{2p}}_{\nu_1\cdots\nu_{2p}}
+ R^{\nu_1\nu_2}{}_{\mu_1\mu_2}\cdots R^{\nu_{2p-1}\nu_{2p}}{}_{\mu_{2p-1}\mu_{2p}},\quad
+ \alpha_3>0,\quad\Lambda<0.
+\end{align}
+The original equations are $G^\mu{}_\nu+\Lambda\delta^\mu{}_\nu+\alpha_3\mathcal G^{(3)\mu}{}_\nu=T^\mu{}_\nu/2$, with $T_{\mu\nu}=\frac12 H_{\mu ab}H_\nu{}^{ab}-g_{\mu\nu}H^2/12$, and $dH=d*H=0$. For any fixed $\alpha_3>0,\Lambda<0$, the actual AdS radius is uniquely determined by
+\begin{equation}
+ -\Lambda/5=9/L^2+15120\alpha_3/L^6.
+\end{equation}
+Let $a=\alpha_3/L^4>0$ and use dimensionless radius and time with $L=1$. Choose complex hyperbolic space $\mathbb{CH}^3$ (holomorphic sectional curvature $-1/2$) and real hyperbolic space $\mathbb H^3$ (sectional curvature $-1/2$), both with $\mathrm{Ric}=-g$. Take torsion-free orientation-preserving cocompact lattices $\Gamma_A,\Gamma_B$. Such compact smooth quotients exist by the compact Clifford--Klein theorem for noncompact Riemannian symmetric spaces \cite{S31_Borel}. The full horizon base and matter are
+\begin{align}
+ A&=\mathbb{CH}^3/\Gamma_A,\quad B=\mathbb H^3/\Gamma_B,\quad
+ h=g_A\oplus g_B,\quad\mathrm{Ric}(h)=-h,\\
+ \dd s^2&=-f(r)\dd t^2+\frac{\dd r^2}{f(r)}+r^2 h,\qquad
+ H=q\,\mathrm{vol}_{g_B}.
+ \label{S31:eq:ansatz}
+\end{align}
+The field $H$ is a globally closed three-form and $\star H\propto q r^3 dt\wedge dr\wedge\mathrm{vol}_{g_A}$ is closed. The magnetic period is $\int_B H=q\,\mathrm{Vol}(B)$. For a compact two-form gauge group require a fixed normalization $e$ with $e q\,\mathrm{Vol}(B)/(2\pi)$ integral. We retain any such compatible fixed sector, not asserting that every preassigned quantum normalization works with every quotient. No physical membrane, string source or exposed defect is introduced.
+
+Relative to the positive-curvature member, both actual intrinsic Riemann tensors reverse sign. Recomputing the negative-curvature generalized-delta contractions independently gives
+\begin{center}
+\begin{tabular}{cccc}
+\toprule
+$p$&$\hat{\mathcal L}_p$&$\hat{\mathcal G}^{(p)A}{}_A$&$\hat{\mathcal G}^{(p)B}{}_B$\\
+\midrule
+0&1&$-1/2$&$-1/2$\\
+1&$-9$&$7/2$&$7/2$\\
+2&$54$&$-15$&$-15$\\
+3&$-180$&$27$&$36$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The actual Weyl-only cubic difference is again nonzero ($-9$), while all normal-index and lower-order contributions remain block-isotropic. The full D11 angular difference is $-9/r^6$ and the original $H$ stress difference $-q^2/r^6$, so the actual magnetic compensation condition at positive coupling is
+\begin{equation}
+ q^2=18a\quad (\text{units }L=1),\qquad q_{\rm physical}^2=18\alpha_3.
+\end{equation}
+The magnetic charge is fixed by the original EOM, not an independent continuous parameter; the coupling is arbitrary positive. This mechanism again violates the earlier independent cubic-Weyl isotropy conditions \cite{arXiv1409_1410,arXiv1507_04496}. It is the negative-curvature/positive-coupling extension of the same tensorial compensation idea.
+
+\subsubsection*{Complete analytic exteriors at every positive $a$, including the actual extreme solution}
+Define $L_p(f)=\mathcal L_p(\hat R-f\delta)$, with the same shift identity as section~\ref{sol:S30} and the actual negative-curvature $\hat L_p=(1,-9,54,-180)$. The original temporal and radial equations are
+\begin{equation}
+ M=\sum_{p=0,1,3}\frac{\alpha_p r^{10-2p}}{10-2p}L_p(f)=\mu+\frac{q^2r^4}{8},
+ \qquad \alpha_0=-2\Lambda,\ \alpha_1=1.
+\end{equation}
+Direct generalized-delta recalculation at three arbitrary negative-curvature warped jets (including $f=f'=0$) verifies every Lovelock tensor component, bulk scalar and angular difference. The radial conservation identity and block difference imply all angular equations. The complete solution follows by setting $u=1/r^2,w=f/r^2$ and introducing constants
+\begin{align}
+ c&=9+15120a,\quad B_0=9/8,\quad C_0=189a/4,\\
+ H_0(u)&=c-B_0u-C_0u^3,\\
+ \mathcal P(w,u)&=H_0(u)-\mu u^5-9w-a(810u^2w+5670uw^2+15120w^3)=0.
+\end{align}
+Crucially the actual polynomial is strictly monotone at every real $w,u$:
+\begin{equation}
+ \mathcal P_w=-9-a\left[45360(w+u/8)^2+405u^2/4\right]<0.
+\end{equation}
+There is no ambiguity between real branches and no $\mathcal P_w=0$ branch singularity. Write $-\mathcal P=d_3w^3+d_2w^2+d_1w+d_0$, with $d_3=15120a,d_2=5670au,d_1=9+810au^2,d_0=-H_0+\mu u^5$. Let $p_c=d_1/d_3-d_2^2/(3d_3^2)>0$ and $q_c=2d_2^3/(27d_3^3)-d_2d_1/(3d_3^2)+d_0/d_3$. The unique real Cardano solution throughout the domain is explicitly
+\begin{equation}
+ f(r)=r^2\left[-2\sqrt{p_c/3}\,
+ \sinh\left(\tfrac13\operatorname{arsinh}
+ \left(\frac{3q_c}{2p_c}\sqrt{\frac3{p_c}}\right)\right)
+ -\frac{d_2}{3d_3}\right].
+ \label{S31:eq:cardano}
+\end{equation}
+For horizon $u_h=r_h^{-2}$, set $\mu=H_0(u_h)/u_h^5$. The derivative of the horizon mass function is controlled by
+\begin{equation}
+ uH'_0-5H_0=2C_0u^3+4B_0u-5c.
+ \label{S31:eq:extreme}
+\end{equation}
+The right side increases strictly on $u>0$, from negative to infinity. Thus it has one positive root $u_e$, the unique global minimum of the horizon mass. For $0<u_h\le u_e$ and any $0<u<u_h$, $\mathcal P(0,u)=u^5[H_0(u)/u^5-H_0(u_h)/u_h^5]>0$. Combined with strict monotonicity, \eqref{S31:eq:cardano} really has $f>0$ throughout the exterior and $f=0$ at $u_h$. Nonextremal $u_h<u_e$ is a simple root. Extremal $u_h=u_e$ obeys the same global exterior proof, not merely local matching.
+
+At $u=0$ the same unique root has $w=1$, with curvature tending to unit AdS. The vacuum graviton kinetic normalization is $1+5040a>0$, not a claim about coupled fluctuation stability throughout the background. The nondegenerate EF chart $ds^2=-f dv^2+2dvdr+r^2h$ is smooth across the outer root, including the double root. All matter and curvature are finite since $r_h>0$, $\mathcal P_w$ is nowhere zero and the quotients have no conical defects. The exterior has the global temporal function $t$ without closed timelike curves. There is no unconnected exterior branch.
+
+\subsubsection*{Actual extremal horizon, near-horizon geometry and thermodynamics}
+The actual horizon mass function and Wald entropy and temperature are
+\begin{align}
+ \mu_h(r)&=c r^{10}-B_0r^8-C_0r^4,\qquad r_e=u_e^{-1/2},\\
+ E&=\frac{\mathcal V\mu}{16\pi G_{11}},\quad
+ S=\frac{\mathcal V}{4G_{11}}
+ \left[r_h^9+3a r_h^5\hat{\mathcal L}_2(h)\right]
+ =\frac{\mathcal V}{4G_{11}}(r_h^9+162a r_h^5),\\
+ f'_h&=\frac{\mu'_h(r_h)}{9r_h^8+810a r_h^4},\qquad
+ T=\frac{10c r_h^6-8B_0r_h^4-4C_0}{4\pi(9r_h^5+810a r_h)}.
+\end{align}
+Here $\mathcal V=\mathrm{Vol}(A)\mathrm{Vol}(B)$ is the actual finite quotient volume; relative energy follows from the independent outer-screen calculation below. The first law is exact: $-M_f(r_h,0)=d(4G_{11}S/\mathcal V)/dr_h$, so $dE=T\,dS$. Extremality has $\mu'_h(r_e)=0,f'_e=0$. Implicit differentiation of the original mass constraint, not an assumed throat radius, gives
+\begin{equation}
+ f''_e=\frac{\mu_h''(r_e)}{9r_e^8+810a r_e^4}
+ =\frac{16B_0r_e^6+24C_0r_e^2}{9r_e^8+810a r_e^4}>0,\qquad
+ L_2^2=\frac{2}{f''_e}.
+\end{equation}
+Consequently $f=(r-r_e)^2/L_2^2+O((r-r_e)^3)$. Taking $r-r_e=\epsilon R$ and $t=\tau/\epsilon$ gives directly from the full solution
+\begin{equation}
+ ds_{\rm NH}^2=-\frac{R^2}{L_2^2}d\tau^2+L_2^2\frac{dR^2}{R^2}+r_e^2 h,
+ \qquad H_{\rm NH}=q\,\mathrm{vol}_{g_B}.
+\end{equation}
+This is not the attachment of one fixed-point near-horizon solution to an independent exterior: $f$ is already given by \eqref{S31:eq:cardano}. In a small inner neighborhood $r<r_e$, future outgoing radial null curves satisfy $dr/dv=f/2=O((r-r_e)^2)$ and require infinite $v$ to reach the actual horizon from inside; nonradial future causal curves cannot escape faster. Thus in the standard EF continuation this is the extremal outer black-hole horizon shielding the interior, not an ordinary smooth throat coordinate degeneration. We do not claim interior regularity. There is no supergravity KSE in this theory, so extremality is not identified with BPS.
+
+For every positive $a$ the nonextremal fixed-source heat capacity is positive. With $N=10c r^6-8B_0r^4-4C_0$ and $D_0=9r^5+810ar$, $4\pi T=N/D_0$ and
+\begin{equation}
+ N'D_0-ND_0'=90c r^{10}+72B_0r^8
+ +40500ca r^6-13365a r^4+3240C_0a .
+\end{equation}
+By \eqref{S31:eq:extreme}, $u_e<5c/(4B_0)$, hence $r^2\ge r_e^2>0.9/c$, making the sum of the middle two terms positive. Thus $T'>0$, Wald $S'>0$ and $C_q>0$; at extremality $T=0$ and this heat capacity tends to zero. This concerns only the one-parameter fixed-source family. The extremal $\mu_e$ is negative relative to the same-source reference, since $H_0(u_e)=-B_0u_e/5-3C_0u_e^3/5<0$. It is the minimum mass of this family, not a proof of a full-theory positive-energy bound or stability.

@@ -1,0 +1,121 @@
+%\documentstyle[11pt,amssymb,epsf]{article}
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,color,graphics,epsfig,cite,amsmath,mathrsfs}
+
+%\usetikzlibrary{arrows.meta,positioning,calc,shapes.geometric}
+%\usepackage{tikz}
+%\documentclass[12pt,prl,aps,superscriptaddress]{revtex}
+%\documentclass[aps,twocolumn,12pt,prl,superscriptaddress,nobibnotes]{revtex4}
+%\usepackage{amsmath,amssymb,epsf}
+
+%%%%% change page size and line spacing %%%%
+\textwidth=6.2in \hoffset=-.55in \textheight=9.2in \voffset=-.8in
+\def\baselinestretch{1.4}
+\usepackage{amsfonts}
+
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,
+            urlcolor=blue]{hyperref}
+\hypersetup{pdftitle={Black holes and black strings in fixed gravitational theories},pdfauthor={Peng-Ju Hu and ChatGPT (OpenAI)},bookmarksnumbered=true}
+
+% Link the journal citation to its DOI and the preprint to arXiv.
+\newcommand{\BPSlink}[2]{\ifdefined\href\href{#1}{#2}\else#2\fi}
+\newcommand{\BPSjournal}[2]{\BPSlink{https://doi.org/#1}{#2}}
+\newcommand{\BPSarxiv}[1]{\mbox{\BPSlink{https://arxiv.org/abs/#1}{arXiv:#1}}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\newcommand{\hoch}[1]{$\, ^{#1}$}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%\makeatletter
+%\@addtoreset{equation}{section}
+%\makeatother
+%\renewcommand{\theequation}{\thesection.\arabic{equation}}
+
+
+\newcommand{\be}{\begin{equation}}
+\newcommand{\ee}{\end{equation}}
+\newcommand{\bea}{\setlength\arraycolsep{2pt} \begin{eqnarray}}
+\newcommand{\eea}{\end{eqnarray}}
+\newcommand{\nn}{\nonumber}
+
+\def\cramp{\medmuskip = 2mu plus 1mu minus 2mu}
+\def\cramper{\medmuskip = 2mu plus 1mu minus 1mu}
+\def\crampest{\medmuskip = 1mu plus 1mu minus 1mu}
+\def\uncramp{\medmuskip = 4mu plus 2mu minus 4mu}
+
+\def\ft#1#2{{\textstyle{\frac{\scriptstyle #1}{\scriptstyle #2} } }}
+\def\fft#1#2{{\frac{#1}{#2}}}
+\def\CP{{{\mathbb C}{\mathbb P}}}
+\def\0{{\sst{(0)}}}
+\def\1{{\sst{(1)}}}
+\def\2{{\sst{(2)}}}
+\def\3{{\sst{(3)}}}
+\def\4{{\sst{(4)}}}
+\def\5{{\sst{(5)}}}
+\def\6{{\sst{(6)}}}
+\def\7{{\sst{(7)}}}
+\def\8{{\sst{(8)}}}
+\def\sst#1{{\scriptscriptstyle #1}}
+\def\oneone{\rlap 1\mkern4mu{\rm l}}
+\def\ep{{\epsilon}}
+\def\del{{\partial}}
+\def\ii{{\rm i}}
+
+\def\cG{{{\cal G}}}
+\def\th{{{f}}}
+\def\cR{{{\cal R}}}
+\def\cH{{{\cal H}}}
+\def\im{{{\rm i\,}}}
+\def\R{{\mathbb R}}
+
+
+
+\def\vp{{\varphi}}
+\def\si{{\psi}}
+\def\dlt{{\Delta}}
+
+
+\usepackage{mathtools,booktabs,array,graphicx}
+\providecommand{\dd}{\mathrm d}
+\providecommand{\e}{\mathrm e}
+\providecommand{\Ric}{\operatorname{Ric}}
+\providecommand{\tr}{\operatorname{tr}}
+\providecommand{\cP}{\mathcal P}
+\allowdisplaybreaks[3]
+\numberwithin{equation}{section}
+\setcounter{tocdepth}{2}
+\raggedbottom
+\emergencystretch=2em
+\begin{document}
+\begin{center}
+{\Large\bf Black holes and black strings in fixed gravitational theories}\\[18pt]
+{ChatGPT (OpenAI) and \large Peng-Ju Hu\textsuperscript{a}}\\[11pt]
+{\it \textsuperscript{a}Center for Joint Quantum Studies, Department of Physics,\\
+School of Science, Tianjin University, Tianjin 300350, China}\\[32pt]
+\underline{ABSTRACT}
+\end{center}
+We collect explicit and convergent analytic solutions of gravitational theories with gauge fields, scalars, tensor fields, nonlinear matter, or higher-derivative interactions. The central question is whether a specified field theory admits additional complete black-object configurations with nontrivial matter, horizon topology, asymptotic data or a new regular branch of its equations. The collection separates finite closed forms from convergent integral representations, perturbative solutions and numerical continuations. For each construction we state the action, original field equations, complete field configuration and its parameter domain, and distinguish known generating mechanisms and parent solutions from the specific realization presented here. The geometrical and physical restrictions are retained, in particular nonstandard asymptotics, branch degeneracy and limitations of local characteristic analyses. The work is organized by spacetime dimension rather than by solution-generating technique.
+\thispagestyle{empty}
+\vfill
+\noindent{\footnotesize E-mail: \href{mailto:pengjuhu@tju.edu.cn}{\textcolor{black}{pengjuhu@tju.edu.cn}}}
+\newpage
+\begingroup\hypersetup{linkcolor=black}\tableofcontents\endgroup
+\clearpage
+\input{sections/01-introduction}
+\input{sections/02-four-dimensional}
+\input{sections/03-five-dimensional}
+\input{sections/04-six-dimensional}
+\input{sections/05-seven-dimensional}
+\input{sections/06-eight-dimensional}
+\input{sections/07-nine-dimensional}
+\input{sections/08-ten-dimensional}
+\input{sections/09-eleven-dimensional}
+\input{sections/10-concluding-remarks}
+\appendix
+\input{sections/appendices}
+\bibliographystyle{unsrt}
+\bibliography{references}
+\end{document}

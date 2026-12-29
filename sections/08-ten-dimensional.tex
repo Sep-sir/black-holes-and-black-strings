@@ -1,0 +1,195 @@
+\section{Ten-dimensional solutions}
+\subsection{Spherical type-IIB S-folds with two Cartan dyonic charges}
+\label{sol:S08}
+The consistent supergravity uplift and lower-dimensional parent are known. The novel candidate is the quantized full ten-dimensional matter and geometry, whose horizon Ricci-square invariant distinguishes charge distributions even at the same four-dimensional metric. For the closest comparisons, see \cite{arXiv2407_11593}.
+
+\subsubsection*{Fixed IIB theory and five-dimensional gauge fields}
+Section~\ref{sol:S06} uses a free axion to support an Einstein--AdS product seed and obtained four-dimensional massive-vector black holes by helical reduction. Here we introduce no freely reconstructed couplings and instead use the IIB five-sphere Cartan reduction\cite{arXivhep_th_9903214}. The aim is to determine whether actual supergravity equations permit such black holes and whether charge distributions have genuine higher-dimensional geometric significance.
+In ten-dimensional Einstein frame set the NSNS and RR three-forms to zero, retaining dilaton $\Phi$, RR axion $C_0$ and the self-dual five-form. The original equations are
+\begin{align}
+ R^{(10)}_{MN}&=\tfrac12\partial_M\Phi\partial_N\Phi+
+ \tfrac12e^{2\Phi}\partial_MC_0\partial_NC_0
+ +\frac1{96}F_{MPQRS}F_N{}^{PQRS},\label{S08:IIB}\\
+ F_5&=*_{10}F_5,\quad \dd F_5=0,\quad
+ \Box_{10}\Phi-e^{2\Phi}(\partial C_0)^2=0,\quad
+ \nabla_M(e^{2\Phi}\partial^MC_0)=0.
+\end{align}
+The zero three-forms and their Bianchi identities are consistent. The five-dimensional STU sector has three Cartan vectors and two scalars, represented by $X_i=e^{-\boldsymbol a_i\cdot\boldsymbol\phi/2}$, $\prod_iX_i=1$, with $\sum_i\boldsymbol a_i=0$ and $\boldsymbol a_i\cdot\boldsymbol a_j=4\delta_{ij}-4/3$. With the IIB singlet axio-dilaton the corresponding action is
+\begin{align}
+ 16\pi G_5 I_5=\int\big[&(R+4g^2\sum_iX_i^{-1})*1
+ -\tfrac12\dd\boldsymbol\phi\wedge*\dd\boldsymbol\phi
+ -\tfrac12\dd\Phi\wedge*\dd\Phi
+ -\tfrac12e^{2\Phi}\dd C_0\wedge*\dd C_0 \notag\\
+ &-\tfrac12\sum_i X_i^{-2}F_i\wedge*F_i+
+ A_3\wedge F_1\wedge F_2\big],\qquad F_i=\dd A_i .
+ \label{S08:stu}
+\end{align}
+Here $g>0$ is the gauge coupling, $\Lambda_5=-6g^2$, and the Chern--Simons form agrees with Eq.~(2.9) of Ref.~\cite{arXivhep_th_9903214}. We need only the particular solution sector $X_i=1,C_0=0$. We do not assume the equations of fields set to zero can be removed, nor require a separate assumption of a general truncation for arbitrary spacetime-dependent $\Phi,C_0,X_i$. All ten-dimensional fields are exhibited and checked below.
+
+\subsubsection*{Complete charged solution and field equations}
+Take a genuine spherical RN--AdS seed times a flat direction:
+\begin{align}
+ \dd s_5^2&=-f\dd t^2+\frac{\dd r^2}{f}
+ +r^2(\dd\theta^2+\sin^2\theta\,\dd\bar\phi^2)+\dd z^2,\\
+ f&=1-\frac{2m}{r}+\frac{s}{r^2}+\frac{r^2}{L^2},\quad
+ L^2=\frac3{4g^2},\quad \Phi=\lambda z,\quad
+ \lambda^2=8g^2,\quad X_i=1,\quad C_0=0 .
+\end{align}
+For each actual Cartan field use the fixed normalization
+\begin{equation}
+ F_i=\frac{2q_i}{r^2}\dd r\wedge\dd t+
+ 2p_i\sin\theta\,\dd\theta\wedge\dd\bar\phi .
+\end{equation}
+To avoid exciting the original STU scalars, all $X_i^{-2}F_i^2$ must be equal (at $X_i=1$ the potential gradient vanishes). The parent product's $zz$ Einstein equation at fixed $\lambda^2=8g^2$ requires $\sum_iF_i^2=0$. Together these force every $F_i^2$ to vanish. The three genuine Maxwell--CS equations are
+\begin{equation}
+ \dd(X_i^{-2}*_5F_i)=F_j\wedge F_k \quad
+ (i,j,k)\ \text{cyclic}.
+\end{equation}
+Their left-hand sides vanish for the individual horizontal spherical Maxwell fields; each right-hand side must also vanish. The conditions reduce to
+\begin{align}
+ F_i^2&=\frac{8}{r^4}(p_i^2-q_i^2)=0,\\
+ F_i\wedge F_j&=4(q_ip_j+q_jp_i)\sin\theta\,
+ \dd r\wedge\dd t\wedge\dd\theta\wedge\dd\bar\phi=0,\qquad i\ne j.
+\end{align}
+Thus every nonzero field has $p_i=\pm q_i$ and two nonzero fields must have opposite signs; at most two species can be present. A complete nonzero two-species family is
+\begin{equation}
+ p_1=q_1,\quad p_2=-q_2,\quad p_3=q_3=0,\qquad
+ s=2(q_1^2+q_2^2).
+ \label{S08:charge}
+\end{equation}
+The amplitudes $q_1,q_2$ are independent, allowing species permutations and overall sign choices. The sum of the two Maxwell stresses gives precisely $s=\sum_i(q_i^2+p_i^2)$ in the seed Ricci equations. Axion curvature compensation in the $zz$ equation gives $\Lambda_4=2\Lambda_5/3=-3/L^2$. This has the same metric class as the equal-amplitude dual pair of section~\ref{sol:S06}, but the charge distribution need no longer be equal. In the fixed Cartan basis the nonlinear Xi couplings and CS tensor do not permit arbitrary charge redistributions as if the two Maxwell fields had a free O(2) symmetry.
+
+\paragraph{Direct ten-dimensional fields and original EOM}
+Let $\sum_i\mu_i^2=1$, with three internal angles $\psi_i$ of period $2\pi$. Equations (2.1),(2.8) of Ref.~\cite{arXivhep_th_9903214} at $X_i=1$ give
+\begin{align}
+ \dd s_{10}^2&=\dd s_5^2+g^{-2}\sum_{i=1}^3[
+  (\dd\mu_i)^2+\mu_i^2(\dd\psi_i+gA_i)^2],\label{S08:10metric}\\
+ F_5&=(1+*_{10})\mathcal G_5,\qquad
+ \mathcal G_5=-4g\,\epsilon_5+
+ \frac1{2g^2}\sum_i\dd(\mu_i^2)\wedge(\dd\psi_i+gA_i)\wedge *_5 F_i .
+ \label{S08:10flux}
+\end{align}
+Also take $C_0=0$, $\Phi=\lambda z$, with both three-forms zero. The five-dimensional horizontal frame and internal spherical frame of \eqref{S08:10metric} permit direct computation. At $X_i=1$ the base Ricci enters the ten-dimensional horizontal Ricci linearly; the additional axio-dilaton stress lies only along base $zz$. Standard sphere F5 identities still correspond to the unchanged STU scalar and Maxwell--CS equations, and consistency of the singlet can thus be checked directly. Specifically, the script uses $\mu_1=\sin\alpha\cos\beta,\mu_2=\sin\alpha\sin\beta,\mu_3=\cos\alpha$, computing 42 nonzero coordinate five-form components and their exterior derivatives. Both $\dd F_5=0$ and self-duality hold symbolically exactly. We form the ten-dimensional Christoffel and Ricci tensors from second derivatives of the original metric and compare every component to the right side of \eqref{S08:IIB}. At four sample points of different charge distributions, finite helical twist and internal angles, all with actual outer horizons (including integer magnetic charges with even Chern sum), 38-digit arithmetic gives maximum residuals of order $10^{-38}$.
+Since $\nabla\Phi=\lambda\dd z$ and the local product chart has $g^{zz}=1$ and is independent of $z$, $\Box_{10}\Phi=0$ and $(\partial\Phi)^2=\lambda^2$; the same follows directly from the inverse in the helical chart. The other scalar equation is immediate at $C_0=0$. All original IIB equations thus close.
+
+\subsubsection*{True compactification, four-dimensional action and global conditions}
+\paragraph{Hyperbolic SL(2,Z) monodromy}
+A linear dilaton is not a periodic real scalar on a circle. In IIB one can use the known S-fold construction\cite{arXiv1907_04177} to identify the change of $\tau=C_0+ie^{-\Phi}=ie^{-\lambda z}$ under a genuine SL(2,Z) duality. Under $z\to z+L_z$, the monodromy in the diagonal chart is
+\begin{equation}
+ D=\operatorname{diag}(e^{-\lambda L_z/2},e^{\lambda L_z/2}),\qquad
+ k=2\cosh(\lambda L_z/2)\in\mathbb Z,\quad k\ge3.
+\end{equation}
+With $\eta_\pm=(k\pm\sqrt{k^2-4})/2$, the explicit constant SL(2,R) transformation
+\begin{equation}
+ C=\frac1{\sqrt{\eta_+-\eta_-}}\begin{pmatrix}\eta_-&-\eta_+\\1&-1\end{pmatrix},
+ \qquad CDC^{-1}=\begin{pmatrix}k&-1\\1&0\end{pmatrix}\in SL(2,\mathbb Z)
+\end{equation}
+gives the actual IIB scalar $\tau'=C\cdot\tau$ (fractional-linear action), with the integer hyperbolic transformation after one circuit. The original Einstein-frame metric and F5 are duality singlets, and the two zero three-forms remain zero. The period is $L_z=2\operatorname{arccosh}(k/2)/|\lambda|$. This is a locally smooth SL(2,Z)-patched S-fold, not an ordinary geometric reduction with a globally single-valued dilaton. This integer hyperbolic family suffices; we do not assert that it exhausts all conjugacy classes.
+
+\paragraph{Magnetic quantization and ordinary spin condition}
+Take north and south magnetic potentials $A_i^N=2p_i(1-\cos\theta)\dd\bar\phi$ and $A_i^S=-2p_i(1+\cos\theta)\dd\bar\phi$, with identical electric potential $-2q_i(1/r-1/r_h)\dd t$. The overlap difference is $4p_i\dd\bar\phi$. Equation \eqref{S08:10metric} requires the internal angular transition
+\begin{equation}
+ \psi_i^N=\psi_i^S-n_i\bar\phi,\qquad
+ n_i=\frac{g}{2\pi}\int_{S^2}F_i=4gp_i\in\mathbb Z.
+ \label{S08:chern}
+\end{equation}
+The S5 fiber is the unit sphere bundle in a sum of three complex line bundles. Its vertical tangent bundle plus a trivial line is the pullback of that rank-six real bundle; its second Stiefel--Whitney class is the sum of the three first Chern classes modulo two. The exterior base is spin, and the S5 pullback on degree-two cohomology is injective. For an ordinary ten-dimensional spin bundle we therefore conservatively impose
+\begin{equation}
+ n_1+n_2+n_3=0\quad\bmod 2.
+\end{equation}
+Monodromy solely along $z$ cannot simply cancel an S2 spin obstruction. We do not claim to classify every possible generalized spin/duality structure. The internal five-sphere flux is $4\pi^3/g^4$; in the usual RR flux convention require $(2\pi\ell_s)^{-4}\int_{S^5}F_5\in\mathbb Z$ (rewritten correspondingly in other RR units). Since the nontrivial compact part of the exterior base is S2 and a circle and the S5-fiber orientation is preserved, there is no additional independent five-cycle generator. Choose fixed $g$ compatible with that condition. This checks ordinary quantization of a local supergravity solution, not all quantum string corrections or potential global anomalies.
+
+\paragraph{The genuine helical lift on magnetic fibers}
+The five-dimensional helix is $K=\partial_z+B\partial_{\bar\phi}$. Its lift to the ten-dimensional magnetic bundle must respect \eqref{S08:chern}. With the north-patch internal angles fixed during the lift, the south-patch angles must increase by $n_i B L_z$. The adapted coordinates are
+\begin{align}
+ \phi&=\bar\phi-Bz,\qquad
+ \widetilde\psi_i^N=\psi_i^N,\quad
+ \widetilde\psi_i^S=\psi_i^S-n_i Bz,\\
+ \widetilde\psi_i^N&=\widetilde\psi_i^S-n_i\phi .
+\end{align}
+Thus the north--south transition depends only on the periodic four-dimensional angle $\phi$, while the independent $z$ identification fixes $\phi,\widetilde\psi_i$ in the adapted charts. A shift $\phi\to\phi+2\pi$ changes the overlap by integer multiples of $2\pi$; under $z\to z+L_z$ the overlaps are unchanged and the axio-dilaton undergoes the stated SL(2,Z) transformation. No extra charge-quantization condition on finite real $B$ is needed. Other integer lifts represent other Wilson data, not automatically equivalent. This construction prevents spurious branches or multivalued coordinates on the magnetic axes.
+
+\paragraph{Fixed four-dimensional theory and fields}
+Locally reduce in the duality chart $C_0=0$, writing $\Phi=\lambda z+\chi$, KK dilaton $\varphi$ and independent Cartan Wilson scalars $\sigma_i$. Define $\mathcal F=\dd\mathcal A$, $G_i=\dd A_i^{(4)}+\sigma_i\mathcal F$, and $D\chi=\dd\chi-\lambda\mathcal A$. Termwise reduction of \eqref{S08:stu} gives
+\begin{align}
+ \mathcal L_4&=R-\tfrac12(\partial\varphi)^2-\tfrac12(\partial\boldsymbol\phi)^2
+ -\tfrac14e^{-\sqrt3\varphi}\mathcal F^2-\tfrac12(D\chi)^2-V\notag\\
+ &\quad-\sum_iX_i^{-2}\left(\tfrac14 e^{-\varphi/\sqrt3}G_i^2+
+ \tfrac12e^{2\varphi/\sqrt3}(\partial\sigma_i)^2\right),\\
+ V&=-4g^2e^{\varphi/\sqrt3}\sum_iX_i^{-1}+\tfrac12\lambda^2e^{\sqrt3\varphi},\\
+ \mathcal L^{\rm CS}_4&=\sigma_3G_1\wedge G_2+
+ A_3^{(4)}\wedge(G_1\wedge\dd\sigma_2+\dd\sigma_1\wedge G_2).
+\end{align}
+The first two expressions multiply the volume form and the final four-form is added, with overall factor $1/(16\pi G_4)$. This compact action does not enumerate all maximal-supergravity degrees of freedom; it is the relevant sector descending from \eqref{S08:stu}. The complete four-dimensional fields follow from section~\ref{sol:S06} with $H=1+B^2r^2\sin^2\theta$:
+\begin{align}
+ \dd s_4^2&=\sqrt H[-f\dd t^2+f^{-1}\dd r^2+r^2\dd\theta^2]
+ +H^{-1/2}r^2\sin^2\theta\,\dd\phi^2,\\
+ \varphi&=-\tfrac{\sqrt3}{2}\log H,\quad
+ \mathcal A=Br^2\sin^2\theta\,\dd\phi/H,\quad X_i=1,\quad\chi=0,\\
+ \sigma_i&=B a_{i\phi}^{N},\quad
+ A_i^{(4),N}=a_i^N-\sigma_i\mathcal A,\quad
+ A_i^{(4),S}=a_i^S-\sigma_i\mathcal A.
+\end{align}
+Here $a_i^{N,S}$ are the horizontal parts of the original five-dimensional potentials with $\bar\phi$ replaced by $\phi$. The south-patch internal angle has already transformed as above, so $\sigma_i=B(a_{i\phi}^{S}+n_i/g)=Ba_{i\phi}^{N}$ agrees on overlaps. The third Cartan vector and its scalar vanish, but its original CS equations still hold: $F_1\wedge F_2=0$ decomposes into both $G_1\wedge G_2=0$ and $G_1\wedge\dd\sigma_2+\dd\sigma_1\wedge G_2=0$. All fixed action coefficients are independent of $m,B,q_1,q_2$.
+
+\subsubsection*{Complete horizon, thermodynamics and absence of BPS}
+There is a genuine nonextremal black-hole parameter region. The function $\Delta=r^2 f$ is strictly convex for $r>0$. For nonzero $s$ the extremal radius and mass satisfy
+\begin{equation}
+ s=r_e^2+3r_e^4/L^2,\qquad m_e=r_e(1+2r_e^2/L^2).
+\end{equation}
+For $m>m_e$ there are two positive roots, and the largest $r_h$ is the event horizon; in the uncharged case $m>0$ gives a positive root. The parent extends in ingoing coordinates, with potentials in a regular gauge $A_t(r_h)=0$ and smooth field strengths from $A_t\dd v$. North--south magnetic patches and degenerating spherical fiber angles retain their standard smoothness. Since the ten-dimensional fiber metric is positive definite, the exterior base time function $t$ is still a time function; all finite-radius exterior curvature and field strengths are regular. The helical lift gains further nonnegative norm contributions from $\mu_i^2$ and remains spacelike. Horizontal lifting of causal curves leaves the event horizon unchanged. The four-dimensional section is S2; the compact five-dimensional section is a rotation mapping torus diffeomorphic to S2 times a circle, and the ten-dimensional section is the actual compact S5 bundle over it, not necessarily a simple product.
+The horizon volume block determinant is independent of the KK fiber connections. At fixed inherited circumference, twist and flux sector, the temperature and area entropy are
+\begin{align}
+ T&=\frac{1-s/r_h^2+3r_h^2/L^2}{4\pi r_h},\\
+ {\rm Area}_{10}&=4\pi r_h^2 L_z\pi^3/g^5,\quad
+ G_4=\frac{G_{10}}{L_z\pi^3/g^5},\qquad
+ S_{\rm BH}=\frac{{\rm Area}_{10}}{4G_{10}}=\frac{\pi r_h^2}{G_4}.
+\end{align}
+At fixed magnetic integers and the electric/magnetic relations \eqref{S08:charge}, $s$ is fixed, and the inherited energy $M=m/G_4$ satisfies
+\begin{equation}
+ \dd M=\frac{1-s/r_h^2+3r_h^2/L^2}{2G_4}\dd r_h
+ =T\dd S_{\rm BH}.
+\end{equation}
+Comparing distinct magnetic integers is not a continuous variation within one fixed topological sector. We do not identify the inherited mass with an ordinary ADM mass for the nonstandard four-dimensional infinity, nor claim a new calculation of the complete ten-dimensional on-shell action with self-dual flux.
+The solution is not BPS even at $m=m_e$. In the local $C_0=0$ chart, the IIB dilatino condition with zero three-forms includes $\Gamma^M\partial_M\Phi\,\epsilon^*=0$. Its Clifford operator is invertible because the dilaton gradient is spacelike with norm squared $\lambda^2>0$, forcing the Killing spinor to vanish. SL(2,R) transformations only change the coset representation and cannot restore supersymmetry. Known instability of the uncharged vacuum also precludes a claim of stability for this family.
+
+\subsubsection*{Why the same four-dimensional metric can have distinct ten-dimensional geometry}
+Could charge redistribution be merely a reparametrization? We answer by calculating invariants directly from the ten-dimensional F5 stress. Distinguish the Ricci scalar $R^{(10)}$ from the Ricci-tensor square $\mathcal I=R^{(10)}_{MN}R_{(10)}^{MN}$, not the square of the Ricci scalar. Define
+\begin{equation}
+ S_c=q_1^2+q_2^2,\qquad X=\mu_1^2,\quad Y=\mu_2^2,\quad
+ T_c=Xq_1^2+Yq_2^2,\quad X,Y\ge0,\quad X+Y\le1.
+\end{equation}
+Contracting all actual orthonormal five-form components gives exactly
+\begin{equation}\begin{aligned}
+ R^{(10)}&=4g^2,\\
+ \mathcal I&=144g^4+\frac{16}{r^8}\big[(S_c-T_c)^2+2XYq_1^2q_2^2\big].
+\end{aligned}\label{S08:invariant}
+\end{equation}
+All internal angles of S5 project to the closed simplex $X,Y\ge0,X+Y\le1$; the remaining three angles do not enter this invariant. Since $0\le T_c\le\max(q_1^2,q_2^2)\le S_c$, the first squared term is at least $\min(q_1^4,q_2^4)$ and the other term is nonnegative. Equality is attained at the corresponding $\mu_i=1$, an ordinary smooth point of the sphere despite angular-coordinate degeneracy. The upper bound follows from $2XYq_1^2q_2^2\le T_c^2/2$: the bracket is at most $S_c^2-2S_cT_c+3T_c^2/2\le S_c^2$, with equality at $X=Y=0$. On the entire compact ten-dimensional horizon, therefore,
+\begin{equation}
+ \min_{\mathcal H}\mathcal I=144g^4+\frac{16\min(q_1^4,q_2^4)}{r_h^8},\qquad
+ \max_{\mathcal H}\mathcal I=144g^4+\frac{16S_c^2}{r_h^8}.
+ \end{equation}
+There is no missing dependence on the remaining S2, circle or fiber angles. In contrast, the internal spherical volume mean is only $144g^4+8S_c^2/r_h^8$, independent of the charge allocation, and cannot distinguish the geometries; this is an additional check. At fixed $g,m,L_z,B$, consider two genuine quantized magnetic pairs
+\begin{equation}
+ (n_1,n_2)=(1,-7),\qquad (n_1',n_2')=(5,-5).
+\end{equation}
+Both have even total Chern number and identical $\sum_i n_i^2=50$, giving $S_c=50/(16g^2)$. The four-dimensional geometry, entropy and horizon radius coincide. Yet their ten-dimensional horizon minima differ by
+\begin{equation}
+ \min_{\mathcal H}\mathcal I_{(5,-5)}-\min_{\mathcal H}\mathcal I_{(1,-7)}
+ =\frac{39}{g^4 r_h^8}>0.
+\end{equation}
+Since the horizon is an intrinsically defined geometric set and the range of a curvature invariant on it is diffeomorphism invariant, this strictly excludes coordinate equivalence of the two ten-dimensional metrics. The difference is not merely renaming matter fields: it is a real geometric distinction, comparing the complete regular horizons in the same Einstein frame rather than a coordinate-restricted curve.
+\begin{figure}[htbp]\centering\includegraphics[width=\textwidth]{figures/iib-sfold-invariant-simplex.pdf}
+\caption{Ten-dimensional invariant for distinct genuine integer assignments on the same four-dimensional seed ($g=0.5,m=11$). The simplex covers all internal spherical scalar values. The normalized minimum changes from $0.0004$ to $0.25$ while the maximum agrees.}
+\end{figure}
+
+\subsubsection*{Finite-rotation restriction and literature}
+Without charge one can replace the parent Einstein section by Kerr--AdS; with $F_i=0$ the sphere is a direct product and the ten-dimensional equations still close. For nonzero charge the present constant-STU solution cannot simply be replaced by arbitrary rotating KN--AdS. For each actual Maxwell field aligned with the KN seed, let $x=\cos\theta$. Direct evaluation of the original potential and inverse metric gives
+\begin{equation}
+ F_i^2|_{x=0}=\frac{8(p_i^2-q_i^2)}{r^4},\qquad
+ \partial_x F_i^2|_{x=0}=\frac{64 a_{\rm rot}p_iq_i}{r^5}.
+\end{equation}
+Both formulas are checked symbolically from the same BL potential. If $a_{\rm rot}\ne0$ and $F_i^2$ must vanish everywhere, then $p_i=q_i=0$. This is a definite obstruction for constant $X_i$, horizontal aligned KN seed and fixed axion compensation, not nonexistence of general charged rotating IIB or gauged STU black holes.
+
+We use the known sphere embedding and gauged STU action of Ref.~\cite{arXivhep_th_9903214}. Without charge or black hole the duality-transformed background is the known nonsupersymmetric round-S5 SO(6) S-fold vacuum of \cite{arXiv1907_04177}, Eq.~(3.76) (set $g=1$, $z=-\eta/\sqrt2$, with their dilaton (3.69)). Such linear-dilaton Janus constructions have earlier antecedents\cite{arXivhep_th_0312055}. This vacuum is known to possess modes below the BF bound in full four-dimensional maximal supergravity\cite{arXiv1907_04177}; we therefore make no stability claim. The 2024 Blackening S-folds\cite{arXiv2407_11593}, Eqs.~(1.1)--(1.3), (4.4)--(4.5), likewise treats genuine S-fold black holes, but their complete solution is the supersymmetric extremal universal black hole with H2 topology and N=2/U(2) or N=4/SO(4) internal vacua. It is not the spherical, independently normalized two-Cartan, nonsupersymmetric and potentially nonextremal family here. We located no identical complete fields with the two Cartan amplitudes in the primary sources examined; this is not exhaustive priority proof. The contribution is a complete charged S-fold/helical embedding in fixed IIB and a ten-dimensional invariant distinction, not an additional novel local four-dimensional metric.

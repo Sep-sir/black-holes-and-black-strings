@@ -1,0 +1,941 @@
+\section{Seven-dimensional solutions}
+\subsection{Skyrme--Kähler magnetic black holes in odd dimensions}
+\label{sol:S20}
+This is one family for all odd D at least seven. Nonzero winding of the SU(2) field and quantized K\"ahler magnetic flux are simultaneous; known two-derivative sigma models or single-factor Skyrme solutions do not contain these full fields. For the closest comparisons, see \cite{arXiv2010_03578,arXiv2303_17442}.
+
+\subsubsection*{Uniform solution in the fixed theory}
+Let $n=D-2=3+2m$, using the ordinary dimensional extension of the standard Skyrme action. The field $U$ is the unit-quaternion identity map on $S^3$, and $J_{\mu\nu}=-\mathrm{tr}(U^{-1}\partial_\mu U U^{-1}\partial_\nu U)/2,\ J=J_\mu{}^\mu$. The standard quadratic and quartic Skyrme terms with an independent Maxwell field have action
+\begin{align}
+16\pi G_D I&=\int\dd^D x\sqrt{-g}\,[R-2\Lambda+L_m],\\
+L_m&=-\tfrac A2J-\tfrac B4(J^2-J_{\mu\nu}J^{\mu\nu})-\tfrac14 F^2,
+\quad A,B>0,\quad \Lambda=-n(n+1)/(2\ell^2).
+\end{align}
+Define $h_3=k^{-1}\dd\Omega_3^2$, $k>0$, and let $h_K$ be a compact Kähler--Einstein metric of real dimension $n-3=2m$, with Kähler form $\omega$ satisfying $\mathrm{Ric}(h_K)=\kappa h_K,\ \nabla\omega=0$. The full solution is
+\begin{align}
+\dd s^2&=-f\dd t^2+\frac{\dd r^2}{f}+r^2(h_3+h_K),\qquad
+F=\frac{Q}{r^n}\dd r\wedge\dd t+p\omega ,\\
+U&=\cos\chi\,{\bf1}+i\sin\chi\,{\bf n}(\theta,\phi)\cdot\boldsymbol{\sigma},\qquad
+{\bf n}=(\sin\theta\cos\phi,\sin\theta\sin\phi,\cos\theta),\\
+\kappa&=(2-A/2)k,\qquad p^2=2Bk^2,\\
+f&=\frac{r^2}{\ell^2}+c-\frac d{r^2}-\frac{\mu}{r^{n-1}}+\frac q{r^{2(n-1)}},\\
+c&=\frac{\kappa}{n-1},\qquad d=\frac{Bk^2}{2(n-3)},\qquad
+q=\frac{Q^2}{2n(n-1)} .
+\end{align}
+The angular difference is identical to that in seven dimensions. Set $j=k/r^2$; the three Skyrme directions have $J_{ab}=j\delta_{ab}$, all others zero, with $J=3j$ and $J^2-J_{\mu\nu}J^{\mu\nu}=6j^2$. In all $n-3$ Kähler directions $F_{ac}F_b{}^c=p^2r^{-4}\delta_{ab}$ from the Kähler form, and it vanishes in the other angular directions. The angular Ricci difference $(2k-\kappa)/r^2$ equals $Aj/2+Bj^2-p^2/(2r^4)$. Neither a product of two-surfaces nor constant sectional curvature of the Kähler base is required.
+
+The original Einstein equations are verified directly in both angular blocks and the equal time/radial block using the Ricci eigenvalues
+\begin{align}
+ R^t{}_t&=R^r{}_r=-f''/2-nf'/(2r),\\
+ R^{S^3}&=\frac{2k-(n-1)f-rf'}{r^2},\quad
+ R^K=\frac{\kappa-(n-1)f-rf'}{r^2},\\
+ G^t{}_t+\Lambda
+ &=\frac{nrf'+n(n-1)f-6k-(n-3)\kappa}{2r^2}+\Lambda\\
+ &=-\frac{3Ak}{4r^2}-\frac{nBk^2}{4r^4}-\frac{Q^2}{4r^{2n}} .
+\end{align}
+All three original Einstein residuals vanish for symbolic arbitrary $n$. The full tangent Skyrme equation remains the tangent projection of $(A+2Bj)\nabla^2Y=-3j(A+2Bj)Y$. Maxwell follows from parallel $\omega$ and constant $r^n F^{rt}$. The horizon trace-free Ricci norm is $3(n-3)(2k-\kappa)^2/(nr_h^4)>0$, proving a non-Einstein horizon invariantly.
+
+\subsubsection*{Genuine irreducible compact complex-hyperbolic examples}
+Take $A>4$ and $\kappa<0$. In the unit complex ball $|z|<1$, define $\mathcal K=-\log(1-|z|^2)$, $g_{a\bar b}=\partial_a\partial_{\bar b}\mathcal K$, giving
+\begin{align}
+g_{a\bar b}&=\frac{(1-|z|^2)\delta_{ab}+\bar z_a z_b}{(1-|z|^2)^2},
+\quad \det g=(1-|z|^2)^{-m-1},\\
+h_K&=\frac{2(m+1)}{|\kappa|}g_{a\bar b}\dd z^a\dd\bar z^b,\qquad
+\omega=\frac{i(m+1)}{|\kappa|}g_{a\bar b}\dd z^a\wedge\dd\bar z^b.
+\end{align}
+The Ricci form $-i\partial\bar\partial\log\det g=\kappa\omega$, hence $\mathrm{Ric}(h_K)=\kappa h_K$. For $m>1$ this is an irreducible complex-hyperbolic space, not the product of $m$ hyperbolic two-surfaces. In the standard arithmetic uniform lattice construction \cite{arXiv1005_4135,arXiv2204_05788}, take the CM field $\mathbb Q(\sqrt2,i)$ and Hermitian matrix $\mathrm{diag}(-\sqrt2,1,\ldots,1)$. The other real embedding is positive definite, implying anisotropy over the number field and a cocompact lattice. Selberg's lemma supplies a torsion-free finite-index subgroup, projecting injectively after the center is excluded, hence a smooth compact complex-hyperbolic quotient. Holomorphic isometries ensure that the Kähler form descends.
+
+A genuine compact $U(1)$ bundle requires integral $[ep\omega/(2\pi)]$. For $\kappa\ne0$, $[\kappa\omega/(2\pi)]=c_1(T^{1,0}K)$, so integer $ep/\kappa$ is sufficient: an integral tensor power of the determinant tangent line bundle and its Ricci connection yields the Maxwell connection. The single fixed theory $A=6,B=1/(2e^2)$ gives $ep/\kappa=-1$ for $p>0$ on every such compact quotient without tuning the curvature or using fractional flux. Positive curvature admits CP$^m$; Ricci-flat bases require a separately integral Kähler class, e.g.\ an appropriate flat torus. For bases without explicit coordinate metrics, only the radial integration is claimed explicit.
+\subsection{Magnetic black holes from tilted compactification of an I-brane}
+\label{sol:S35}
+The I-brane parent and Hagedorn relation are known. The candidate is the lower-dimensional full field configuration for a primitive tilted circle, with nonstandard asymptotics and a divergent unweighted four-form norm. It is not an ordinary AdS black hole. For the closest comparisons, see \cite{arXivhep_th_0508025,arXivhep_th_0412094}.
+
+\subsubsection*{Fixed action and analytic solution}
+Take the $g=0$ ungauged sector of \cite{arXivhep_th_0412094}, with no scalar potential or topological mass; the theory is not adjusted to the geometry. With $F_i=\dd A_i,G=\dd C_3$,
+\begin{align}
+16\pi G_7 I=\int\Big[&R_7*1-\tfrac12\sum_i\dd\phi_i\wedge*\dd\phi_i
+-\tfrac12\sum_i X_i^{-2}F_i\wedge*F_i\nonumber\\
+&-\tfrac12(X_1X_2)^2G\wedge*G+F_1\wedge F_2\wedge C_3\Big],\\
+X_1=&e^{-\phi_1/\sqrt2-\phi_2/\sqrt{10}},\qquad
+X_2=e^{\phi_1/\sqrt2-\phi_2/\sqrt{10}}.
+\end{align}
+The original matter equations include
+\begin{align}
+\dd(X_i^{-2}*F_i)&=F_j\wedge G,\quad (i,j)=(1,2),(2,1),\\
+\dd[(X_1X_2)^2*G]&=F_1\wedge F_2,\quad
+H_3=-(X_1X_2)^2*G,\quad \dd H_3=-F_1\wedge F_2 .
+\end{align}
+Here $H_3$ is the dual field strength, not additional matter. Let $B_i=\cos\theta_i\dd\varphi_i$, with ordinary monopole patches at the poles, and $J_i=k_i\dd B_i$. Define
+\begin{align}
+k_1,k_2&>0,\quad p,q\in\mathbb Z,\quad \gcd(p,q)=1,\qquad
+D=k_1p^2+k_2q^2,\quad C=k_1k_2/D,\\
+Q^2&=\tfrac14(k_1^{-1}+k_2^{-1}),\quad L=5/(2Q),\quad
+\eta=\dd\psi+p B_2-q B_1,\\
+h_5&=k_1\dd\Omega_1^2+k_2\dd\Omega_2^2+C\eta^2,\qquad
+f=1-\mu/R^5 .
+\end{align}
+Here $\dd\Omega_i^2$ are unit round two-sphere metrics, $\psi$ has period $4\pi$, and $\mu>0$. The complete fields are
+\begin{align}
+\dd s_7^2&=-R^2f\dd t^2+L^2\dd R^2/f+R^2 h_5,\label{S35:metric}\\
+X_1=X_2&=1/R,\quad\phi_1=0,\quad\phi_2=\sqrt{10}\ln R,\\
+F_1&=-F_2=\frac{k_1p\dd B_1+k_2q\dd B_2}{\sqrt D},\qquad
+H_3=-C\eta\wedge\dd\eta,\\
+G&=L\sqrt C R^4\dd t\wedge\dd R\wedge W_2,\quad
+W_2=\frac{p}{k_2}J_1-\frac{q}{k_1}J_2 .
+\end{align}
+Use the orientation $-\dd t\wedge\dd R\wedge\eta\wedge J_1\wedge J_2$. Then $G=R^4*H_3$, consistently with the duality signs. A globally defined horizon-regular potential is
+\begin{equation}
+C_3=-\frac{L\sqrt C}{5}(R^5-\mu)\dd t\wedge W_2.
+\end{equation}
+This is a genuine magnetic sector: for $pq\ne0$ the four-form equation is sourced by nonzero $F_1\wedge F_2$. The scales and slopes are fixed magnetic/asymptotic data, not independently variable thermodynamic charges in the fixed-source ensemble.
+
+\subsubsection*{Independent original-equation checks}
+Let $m_1=p^2/(DR^2),m_2=q^2/(DR^2)$, $e_1=Cp^2/(k_2^2R^2),e_2=Cq^2/(k_1^2R^2)$ be the weighted magnetic and electric four-form squares in each plane (each $m_i$ refers to one vector). Define $M=m_1+m_2,E=e_1+e_2$. The original trace-reversed Einstein sources are
+\begin{align}
+R^t{}_t&=-\tfrac15(M+E),\quad R^R{}_R=R^t{}_t+5f/(L^2R^2),\\
+R^{(i)}{}_{(i)}&=m_i-M/5-e_i/2+3E/10,\quad
+R^{\eta}{}_{\eta}=-M/5+3E/10 ,
+\end{align}
+where $(i)$ is either orthonormal direction in horizontal plane $i$. The three eigenvalues of the actual $h_5$ Ricci tensor are
+\begin{equation}
+r_1=1/k_1-Cq^2/(2k_1^2),\quad
+r_2=1/k_2-Cp^2/(2k_2^2),\quad
+r_\eta=\tfrac C2(q^2/k_1^2+p^2/k_2^2).
+\end{equation}
+Direct radial curvature of \eqref{S35:metric}, with these intrinsic eigenvalues, makes all five independent residuals identically zero for arbitrary $k_i,p,q,R,\mu$. Opposite equal-norm gauge fields cancel the $\phi_1$ equation. The second scalar equation is
+\begin{equation}
+\frac{\Box\phi_2}{\sqrt{10}}=(M+E)/5 .
+\end{equation}
+Also $\dd H_3=2CpqJ_1\wedge J_2/(k_1k_2)=-F_1\wedge F_2$; the two Maxwell equations hold by direct form algebra. At three unequal-scale/integer-slope cases, all 49 native seven-dimensional coordinate Einstein components independently vanish, in addition to three coordinate tests of the equal-scale case. This is an independent original-equation check, rather than assuming the literature mapping.
+
+\subsubsection*{Global magnetic bundle, horizon and asymptotics}
+The circle bundle $h_5$ has Chern numbers $(q,-p)$ and is smooth and simply connected for coprime slopes. The generator of its two-cycle lattice projects to $(p,q)$ on the two spheres, with physical flux
+\begin{equation}
+\int_{\Sigma_2}F_1=-4\pi\sqrt D,\qquad
+\int_{\Sigma_2}F_2=+4\pi\sqrt D.
+\end{equation}
+The parent KK circle has period $4\pi\sqrt D$, hence Chern number $-1$. This is a nontrivial magnetic bundle, not a globally exact Maxwell potential. $C_3,H_3$ are globally defined forms; the dual two-form potential can use patches. The horizon $R_h=\mu^{1/5}>0$ is simple, $f$ strictly increases, and $t$ is a global time function for $f>0$, without CTCs. The ingoing transformation $\dd v=\dd t+L\dd R/(Rf)$ removes the radial coordinate singularity. $G$ is regular and the chosen $C_3$ extends through both Kruskal horizons.
+The warped compact section gives the conserved angular norm $J_h^2=R^4h_5(\dot z,\dot z)$ and energy $\mathcal E=R^2 f\dot t$. For timelike/null geodesics ($\epsilon=1,0$),
+\begin{equation}
+L^2\dot R^2=\frac{\mathcal E^2-fJ_h^2}{R^2}-\epsilon f .
+\end{equation}
+Timelike geodesics cannot escape to infinity at finite energy; null geodesics satisfy $|\dot R|\leq\mathcal E/(LR)$, hence reaching infinity requires affine length growing at least as $R^2$. Static orthonormal curvature is $O(R^{-2})$; no finite exterior curvature singularity occurs. Along radial null rays the physical momentum scales as $O(R^{-1})$, the parallel-propagated complementary normalized null vector as $O(R)$, and the angular screen frame is parallel propagated. Curvature components can gain at most two powers of $R$, remaining bounded. For general nonradial escaping rays we establish affine completeness here, not every parallel-propagated component. However the bare seven-dimensional four-form does not decay:
+\begin{equation}
+G^2=-24C(p^2/k_2^2+q^2/k_1^2)R^2,\qquad X_1^2X_2^2G^2=O(R^{-2}).
+\end{equation}
+The running scalar has no finite vacuum value and the bare four-form is unbounded at infinite affine distance. Thus this is not a conventional healthy AdS or flat asymptotic vacuum, and uniform decoupling of the KK tower is not assumed. The parent frame is considered next.
+
+\subsubsection*{Exact known I-brane uplift and quantization}
+Use the eight-dimensional NS action of Eq.(5) of \cite{arXivhep_th_0412094}, $\alpha=1/\sqrt{60}$ and the orthogonal canonical scalar rotation
+\begin{align}
+\varphi&=-\sqrt{5/6}\phi_1-\phi_2/\sqrt6,\quad
+\widehat\phi=\phi_1/\sqrt6-\sqrt{5/6}\phi_2,\\
+\dd s_{8,E}^2&=e^{2\alpha\varphi}\dd s_7^2+
+e^{-10\alpha\varphi}(\dd\zeta+A_1)^2,\qquad
+\widehat H=H_3+F_2\wedge(\dd\zeta+A_1).
+\end{align}
+The coefficients reproduce all three original kinetic couplings. Let $u_i=\dd\psi_i+B_i$, $\psi_i\sim\psi_i+4\pi$. Choose integers $u,v$ with $pv-qu=1$ and put $\psi_1=pz+u\psi,\psi_2=qz+v\psi,\zeta=\sqrt D z$. Then
+\begin{align}
+A_1&=\frac{k_1p(u\dd\psi+B_1)+k_2q(v\dd\psi+B_2)}{\sqrt D},\\
+C\eta^2+(\dd\zeta+A_1)^2&=k_1 u_1^2+k_2 u_2^2,\quad
+\widehat H=-\sum_i k_i u_i\wedge\dd u_i .
+\end{align}
+In string frame, $\Phi=\sqrt3\widehat\phi/2=-5\ln R/2$, $y=L\ln R$. The parent fields become
+\begin{equation}
+\dd s_{8,s}^2=-f\dd t^2+\dd y^2/f+\sum_i k_i(\dd\Omega_i^2+u_i^2),
+\qquad f=1-\mu e^{-2Qy},\quad \Phi=-Q y.
+\end{equation}
+This is the Witten two-dimensional black hole \cite{S35_Witten} times two round three-spheres, $\ell_i^2=4k_i$. All original NS equations independently check: the three-spheres carry parallelizing flux, and the two-dimensional curvature, dilaton and blackening terms cancel. With two additional flat circles this is exactly the nonextremal I-brane of \cite{arXivhep_th_0508025}, Eq.(6.1), not a new parent. The NS fluxes satisfy $\int_{S_i^3}\widehat H=4\pi^2\ell_i^2$, so $\ell_i^2=N_i\alpha'$ in the chosen orientation. Large $N_i$ allow small string-frame curvature; the parent exterior's bare flux and curvature are finite and the asymptotic coupling is weak. Only the classical NS solution is verified, not a quantum spectrum or a uniformly valid truncated EFT.
+
+
+All compact sections have smooth $S^2\times S^3$ topology: a primitive Euler class ensures simple connectivity, $H_2=\mathbb Z$ and the manifold is spin, so the Smale--Barden classification applies. Slopes modify the geometry and fields, not the topology. Fibre integration of the parent NS flux gives pushforward integer $N_1p^2+N_2q^2$ on the primitive two-cycle, distinct from the KK Chern number $-1$. For $(1,0)$ the topological Hopf T-dual of the first sphere is a level-$N_1$ lens space. At fixed parent radii and $G_8$, $\mathcal V_5/G_7=\mathcal V_6/G_8$ is independent of the reduction slope. The total entropy is inherited rather than a new slope-dependent entropy.
+\subsection{Compact Wu-dual black holes of maximal gauged supergravity}
+\label{sol:S79}
+The positive-curvature Wu solution and negative-curvature near-horizon continuation are known. The candidate is the explicit compact negative-curvature full realization, not a new local near-horizon ansatz or a new analytic-continuation method. For the closest comparisons, see \cite{arXiv2610_24084}.
+
+\subsubsection*{Fixed parent theory and the actual solution}
+Gibson, Günel and Pope \cite{arXiv2610_24084} give the complete positive-curvature Wu black hole (Sec.\ 5.1) and its noncompact-dual $AdS_2\times SL(3,\mathbb R)/SO(3)$ near horizon (Sec.\ 3.5). We keep exactly their $SO(5)$ gauge theory, $g=2m>0$, fourteen $SL(5)/SO(5)$ scalars, and five massive three-forms. The relevant terms of their original action (2.1) at the scalar origin are, with the overall Newton factor external,
+\begin{align}
+ 2{\cal L}={}&\left[R+\frac{15m^2}{2}
+ -\frac12 G_{MN}^{AB}G^{MN}_{AB}
+ -m^2 S^A_{MNP}S_A^{MNP}\right]\mathrm{vol}_7\nonumber\\
+ &-6mS_A\wedge DS^A+\sqrt3\,\epsilon_{ABCDE}
+ S^A\wedge G^{BC}\wedge G^{DE}+{\cal L}_{\rm CS}[B].
+\end{align}
+We still check the original scalar equations, not a truncation that omits them. Set $\Sigma_5=\Gamma\backslash SL(3,\mathbb R)/SO(3)$, with unit metric $\gamma$ normalized by $\operatorname{Ric}(\gamma)=-6\gamma$ and local covariant coframe $e^A$. Take $gB=\omega$ as the canonical Levi-Civita connection in the principal embedding. The full configuration is
+\begin{align}
+ ds_7^2&=-h(r)dt^2+\frac{dr^2}{h(r)}+r^2\gamma,\qquad
+ \Pi^i_A=\delta^i_A,\quad G^{AB}=\frac{\mathcal R^{AB}}{2m},\\
+ S^A&=-\frac{2\sqrt3}{m^4r^3}\,dt\wedge dr\wedge e^A,\\
+ h(r)&=-\frac32+\frac{m^2r^2}{4}
+ -\frac{15}{4m^2r^2}-\frac{\alpha}{r^4}
+ +\frac{36}{m^6r^6}.\label{S79:sol}
+\end{align}
+Here $\mathcal R$ is the curvature of the unit negative-curvature section. The independent mass parameter is $\alpha$; neither the twisted magnetic connection nor the three-form amplitude is freely tunable. The unique extremal value is $\alpha_{\rm BPS}=-18/m^4$.
+
+\subsubsection*{Original equations and normalization}
+On the actual five-dimensional principal representation, take real three-dimensional rotation generators $t_i$ and the spin-2 representation $J_i X=[t_i,X]$ on symmetric traceless real matrices. For $\operatorname{tr}(X_aX_b)=\delta_{ab}$, normalize the tangent metric by $\operatorname{tr}/2$ (orthonormal vectors $\sqrt2X_a$). The symmetric-space bracket gives the noncompact curvature
+\begin{equation}
+ \mathcal R_{ab}^{AB}=-\sum_{i=1}^3 (J_i)_{ab}(J_i)^{AB}.
+\end{equation}
+Direct real matrices give $-\sum_iJ_i^2=6\,\mathbf1$ and $\operatorname{tr}J_i^TJ_j=10\delta_{ij}$, curvature norm 300 and both angular contractions $60\delta$. Ordinary form products in the chosen orientation give
+\begin{equation}
+ \epsilon_{ABCDE}\mathcal R^{BC}\wedge\mathcal R^{DE}
+ =96\,*_\gamma e^A .
+\end{equation}
+In fact $DS=0$, since $De^A=0$ and the derivative of the radial coefficient duplicates $dr$. In the physical angular coframe $\hat e^A=r e^A$ and Lorentzian orientation $e^0\wedge e^1\wedge\mathrm{vol}_5$, we obtain $\epsilon_{ABCDE}G^{BC}\wedge G^{DE}=24/(m^2r^4)*_5\hat e^A$ and $*_7 S^A=2\sqrt3/(m^4r^4)*_5\hat e^A$. Thus with ordinary component and wedge conventions the varied action yields
+\begin{equation}
+ 12m^2 *_7 S^A=-12m DS^A+
+ \sqrt3\,\epsilon_{ABCDE}G^{BC}\wedge G^{DE}.
+\end{equation}
+Reference \cite{arXiv2610_24084}, Eq.\ (2.7), prints $6m^2*S=-12mDS-\sqrt3\epsilon GG$. Under ordinary form-component conventions, variation of the mass term carries $2\cdot3!=12$, hence an explicit factor-two issue; the sign also depends on Hodge orientation. The three-form amplitude in their own Eqs.\ (3.18),(5.13) agrees with direct action variation rather than a literal substitution into the printed (2.7). As an independent normalization check, in the standard consistent reduction \cite{arXivhep_th_0005137} use $g_{\rm CLP}=m,F_{\rm CLP}=2G,S_{\rm CLP}=-2\sqrt3 m S$. Its Eq.\ (5) is $DS_{\rm CLP}=m*S_{\rm CLP}+\epsilon F_{\rm CLP}F_{\rm CLP}/8$, which this configuration with $DS=0$ satisfies exactly. The magnitude in the older SLAG treatment \cite{arXivhep_th_0012195}, Eq.\ (2.6), is likewise $1/(4\sqrt3m^2)$, not twice this. We use the consistent original normalization, not a modified theory.
+The $DS$, $S^A\wedge S^B$, $G^3$ and scalar-gradient terms in the original Yang--Mills equation \cite{arXivhep_th_0005137}, Eq.\ (9), vanish ($G$ is purely on the five-dimensional section). Parallel curvature gives $D*_7G=0$; the radial warp derivative also duplicates $dr$. The first Bianchi identity gives $G^A{}_B\wedge S^B=0$ and $D*_7S=0$. All nonzero sources of the scalar equation (10) are gauge-isotropic, so their traceless parts vanish. No equation has been discarded.
+The original Einstein equation (2.6) gives $G^2=75/(m^2r^4)$, $S^2=-360/(m^8r^8)$, with independent mixed components
+\begin{align}
+ R^t_t=R^r_r&=-\frac32m^2-\frac{15}{2m^2r^4}
+ -\frac{216}{m^6r^8},\\
+ R^a_b&=\left(-\frac32m^2+\frac{15}{2m^2r^4}
+ +\frac{72}{m^6r^8}\right)\delta^a_b .
+\end{align}
+The geometrical left sides $-h''/2-5h'/2r$ and $-6/r^2-h'/r-4h/r^2$ give \eqref{S79:sol} with an independent mass constant. In actual Iwasawa coordinates we independently calculate all ten canonical curvature two-forms and all 49 original Einstein components at BPS $r=3,m=1$ and nonextremal $r=4,m=1,\alpha=2$; both tests vanish exactly.
+
+\subsubsection*{Extremality and genuine Killing spinors}
+Set $b(r)=mr/2-3/(2mr)-6/(m^3r^3)$. At $\alpha=-18/m^4$, $h=b^2$ and $b>0$ outside. The diagonal $\mathrm{Spin}(5)$ singlet $\eta$ follows directly from $(\gamma^a\otimes1-1\otimes\Gamma^a)\eta=0$ using their gamma matrices (1.3--1.4) and is one-dimensional. The independent principal embedding gives the compact-reference $F=-\mathcal R$ Clifford contractions
+\begin{align}
+ F_{ab}^{AB}\gamma^{ab}\Gamma_{AB}\eta&=60\eta,\quad
+ F_{ab}^{AB}\gamma^b\Gamma_{AB}\eta=12\gamma_a\eta,\\
+ F_{ab}^{AB}\gamma^{ab}\Gamma_B\eta&=12\Gamma_A\eta .
+\end{align}
+The second identity has a positive sign. Eq.\ (3.13) apparently prints a minus sign, but their actual computation (3.33) uses positive 12. Contraction by the first $\gamma^a$ checks it immediately. For the negative-curvature dual use $-F$ and directly evaluate all seven gravitino and five dilatino gamma contractions of (2.8--2.9), rather than equate extremality with supersymmetry. The magnetic and three-form terms in $\delta\lambda_i=0$ separately vanish.
+In the outward areal-radius orthonormal frame impose $\hat\gamma^{\,1}\epsilon_0=-\epsilon_0$. On the section the intrinsic derivative cancels by the twisted singlet. The remaining angular and external algebraic gravitino coefficients from the mass, magnetic and three-form terms are respectively
+\begin{align}
+ {\cal C}_a&=\frac m4-\frac{3}{4mr^2}-\frac{3}{m^3r^4}
+ =\frac{b}{2r},\\
+ {\cal C}_{0,1}&=\frac m4+\frac{3}{4mr^2}+\frac{9}{m^3r^4}
+ =\frac{b'}2 .
+\end{align}
+The actual spin connection cancels the angular and time terms, and the radial equation is $b\epsilon'-b'\epsilon/2=0$. Hence $\epsilon=\sqrt b\,\epsilon_0$ is a Killing spinor on the complete exterior. The static null frame differs from the regular advanced null frame by a boost $b^{\pm1}$, with spinor factors $b^{\pm1/2}$. The static $\sqrt b$ is therefore converted to a finite nonzero constant component and one proportional to $b$, allowing analytic continuation at the double root. This gives genuine supersymmetry, without an exhaustive enhancement claim.
+
+\subsubsection*{Compact quotient, horizon and exterior regularity}
+Choose a genuine torsion-free cocompact lattice $\Gamma\subset SL(3,\mathbb R)$. For example a real-split central division algebra of degree three over $\mathbb Q$ (finite-place invariants $1/3,-1/3$) yields a norm-one maximal-order cocompact lattice, with a torsion-free finite-index subgroup by Selberg's lemma \cite{arXiv2002_08057}. Its left action on the symmetric space is free and proper (a discrete isotropy group lies in a compact subgroup and is finite). Thus $\Sigma_5$ is smooth, compact and oriented. The metric, canonical SO(3) connection and soldering form are associated to the same principal bundle $\Gamma\backslash SL(3,\mathbb R)$, so the complete fields patch smoothly.
+The compact quotient need not itself be spin. The principal SO3 embedding lifts to SU2 in $\mathrm{Spin}(5)$ with its central element acting as $-1$. The identical geometrical and gauge lifts in $(\mathrm{Spin}(1,6)\times\mathrm{Spin}(5))/\mathbb Z_2$ cancel the central signs, defining the actual twisted spin structure from the same bundle. The diagonal singlet is its trivial subrepresentation, descending to the quotient. The KSE is thus not merely a local spinor on the cover.
+Write $\widetilde\alpha=\alpha+18/m^4$. With $Y=m^2r^2>0$, the horizon equation is
+\begin{equation}
+ m^4\widetilde\alpha=\frac{(Y^2-3Y-12)^2}{4Y}.
+\end{equation}
+The right side diverges at both ends and its derivative is $(Y^2-3Y-12)(3Y^2-3Y+12)/(4Y^2)$, whose second factor is positive. The sole minimum is zero at $Y_0=(3+\sqrt{57})/2$. Thus $\widetilde\alpha<0$ has no root, zero gives a unique double root (genuine BPS), and positive values give two simple roots. In advanced $dv=dt+dr/h$ the outer horizon is smooth, with metric $-h\,dv^2+2dvdr+r^2\gamma$ and three-form proportional to $dv\wedge dr$. The exterior has $h>0$ and global time $t$, with ordinary timelike ALAdS$_7$ boundary $-m^2dt^2/4+\gamma$. Future causal curves satisfy $dr/dv\le h/2$; no outward escape across the future outer root is possible, including the double root by ODE comparison. Every exterior point can signal the boundary, so the horizon is an event horizon.
+The BPS near horizon has radius $r_0=\sqrt{Y_0}/m$ and AdS$_2$ radius $1/b'(r_0)$; direct evaluation gives $\Lambda_2 r_0^2=-19(\sqrt{57}-3)/8$, recovering the known Eqs.\ (3.52,3.56). The section has $R_\gamma^2=900$, $\mathrm{Ric}_\gamma^2=180$, $\mathrm{Riem}_\gamma^2=300$, hence $W_\gamma^2=210>0$, so is not locally isometric to constant-curvature $H^5$; negative Ricci distinguishes it from positive-curvature Wu. No shell or orbifold horizon defect is introduced.
+\subsection{Non-Abelian \texorpdfstring{AdS$_7$}{AdS7} black holes in minimal gauged supergravity}
+\label{sol:N92}
+A convergent full-exterior construction within the explicit small-hair domain.
+
+\subsubsection*{Original fixed supergravity and global gauge field}
+Use L\"u--Pope \cite{arXivhep_th_0008050}, Eqs. (23)--(24), with signature $(-++++++)$, $X=e^{-\phi/\sqrt{10}}$, and gauge coupling $g>0$. The original action is
+\begin{align}
+16\pi G I=\int\big[& R*1-\tfrac12\dd\phi\wedge*\dd\phi -V*1
+-\tfrac12 X^4 H\wedge*H-\tfrac12 X^{-2} F^i\wedge*F^i\nonumber\\
+&+\tfrac12 F^i\wedge F^i\wedge B
+-\tfrac{g}{2\sqrt2} H\wedge B\big],\\
+F^i&=\dd A^i+\tfrac g2\epsilon_{ijk}A^j\wedge A^k,
+\qquad H=\dd B,\\
+V&=g^2(\tfrac14 X^{-8}-2X^{-3}-2X^2).
+\end{align}
+Here $B$ is a three-form. The original odd-dimensional self-duality condition must be imposed, not replaced solely by its second-order tensor equation:
+\begin{align}
+X^4*H&=-\frac g{\sqrt2}B+\tfrac12\omega_3,\\
+\omega_3&=A^i\wedge F^i-\frac g6\epsilon_{ijk}A^i\wedge A^j\wedge A^k,
+\quad \dd\omega_3=F^i\wedge F^i .
+\end{align}
+The true AdS$_7$ vacuum has $X=1$, $V=-15g^2/4$, $V_\phi=0$ and $V_{\phi\phi}=-g^2$. Set the AdS radius to unity ($g^2=8$); the scalar mass $m^2\ell^2=-8$ lies above the BF bound $-9$. No coupling has been tailored to the geometry.
+Let $\gamma_3=\frac14\sum_i(\sigma^i)^2$ be the unit $S^3$ metric with $\dd\sigma^i=-\frac12\epsilon_{ijk}\sigma^j\wedge\sigma^k$, and choose $\gamma_2=\frac12\dd\Omega_2^2$, so both factors have $\operatorname{Ric}_\gamma=2\gamma$. The globally smooth left-invariant forms on $S^3$ give
+\begin{equation}
+\begin{aligned}
+A^i&=\frac{\sigma^i}{2g},&
+F^i&=-\frac1{8g}\epsilon_{ijk}\sigma^j\wedge\sigma^k,\\
+\omega_3&=-\frac{\sigma^1\wedge\sigma^2\wedge\sigma^3}{2g^2},
+&B&=\frac{\omega_3}{\sqrt2 g},\qquad H=0 .
+\end{aligned}
+\end{equation}
+The true YM curvature has rank three, not a single Abelian circle. Here $F^i\wedge F^i=0$ and $\omega_3$ is closed; although $H=0$, the original self-duality fixes $B$ in this gauge, so it may not simply be set to zero. The gauge and tensor potentials are given in the same global trivial-bundle chart; large gauge transformations require the corresponding CS and three-form transformations preserving the self-duality combination. This is a full classical seven-dimensional configuration, without an additional assertion of eleven-dimensional flux quantization or KSE.
+
+\subsubsection*{Area gauge and original radial equations}
+The actual metric and scalar are
+\begin{equation}
+\dd s^2=-N^2 f\dd t^2+\frac{\dd r^2}{f}
++r^2(e^{2w}\gamma_3+e^{-3w}\gamma_2),\qquad \phi=\phi(r).
+\end{equation}
+The angular volume is always $r^5V_\gamma$, and normalize $t$ so that $N(\infty)=1$. The meron identically solves the original YM equation $D(X^{-2}*F^i)=0$; the tensor equation and self-duality also hold exactly. The squared magnetic curvature and its diagonal $S^3$ contraction are
+\begin{equation}
+\sum_i(F^i)^2=\frac6{g^2r^4e^{4w}},\qquad
+\sum_i F^i_{a c}F^{i b c}=\frac2{g^2r^4e^{4w}}\delta_a^b.
+\end{equation}
+Hence in this $H=0$ sector retaining all original equations, the Einstein and scalar equations are
+\begin{align}
+R_{\mu\nu}&=\tfrac12\partial_\mu\phi\partial_\nu\phi+\tfrac15 Vg_{\mu\nu}
++\tfrac12 X^{-2}\sum_i\left(F^i_{\mu\rho}F^i_\nu{}^\rho
+-\tfrac1{10}(F^i)^2g_{\mu\nu}\right),\\
+\Box\phi&=V_\phi+\tfrac1{2\sqrt{10}}X^{-2}\sum_i(F^i)^2 .
+\end{align}
+Write $a=\log r+w,b=\log r-3w/2$ for the logarithmic radii; $3a'+2b'=5/r$. The angular Ricci eigenvalues are $2e^{-2a}-fa''-Ca'$ and $2e^{-2b}-fb''-Cb'$, with $C=f'+fN'/N+5f/r$. The original $rr-tt$ difference, angular difference and weighted angular mean give
+\begin{align}
+\frac{N'}N&=\frac r{10}\phi'^2+\frac{3r}2w'^2,\\
+(r^4Nf)'&=r^4N\left[\frac K r-\frac{rV}{5}
+-\frac{3X^{-2}e^{-4w}}{10g^2r^3}\right],\\
+(r^5Nfw')'&=r^5N\left[\frac4{5r^2}(e^{-2w}-e^{3w})
+-\frac{2X^{-2}e^{-4w}}{5g^2r^4}\right],\\
+(r^5Nf\phi')'&=r^5N\left[V_\phi+\frac{3X^{-2}e^{-4w}}{\sqrt{10}g^2r^4}\right],
+\end{align}
+Here $K=2(3e^{-2w}+2e^{3w})/5$. The component identities are replayed in the audit. The remaining Einstein $tt,rr$ components are not simply discarded: the trace-reversed residual is $(Z,Z,0,\ldots,0)$, so the original Einstein residual is $(0,0,-Z,\ldots,-Z)$. By the original matter equations and Bianchi identity its radial divergence is $5Z/r=0$, and thus all equations hold.
+
+\subsubsection*{Exact whole-exterior generating map}
+Let $r=h$ be a nonextremal horizon and introduce $x=h/r\in[0,1]$, $\epsilon=h^{-2}$, $A=x^2 f/h^2$, $B_f=NA$ (distinct from the three-form $B$), and $A_0=1-x^6$. Primes below denote $x$ derivatives until the thermodynamics section. Write $E_m=X^{-2}e^{-4w}$. Given $\phi,w$, two metric functions are fixed by exact quadratures:
+\begin{align}
+N(x)&=\exp\left[-\int_0^x t\left(\frac{\phi'^2}{10}
++\frac32 w'^2\right)\dd t\right],\\
+B_f(x)&=x^6\int_x^1 N(t)\left[-\frac{V}{5t^7}
++\frac{\epsilon K}{t^5}
+-\frac{3\epsilon^2 E_m}{10g^2t^3}\right]\dd t.
+\end{align}
+Set $\phi=x^4u$ and leave $w(x)$ as the other unknown. The magnetic source resonates with the fast scalar falloff, so $u$ may contain $\log x$, but not $x^{-2}$. Define $\delta B=B_f-A_0$ and the two fixed inverse operators
+\begin{equation}
+\mathcal A_u u=-(x^3A_0u')'+16x^7u,\qquad
+\mathcal A_w w=-(x^{-5}A_0w')'.
+\end{equation}
+The physical equations are equivalent to $u=\mathcal A_u^{-1}S_u$, $w=\mathcal A_w^{-1}S_w$, with
+\begin{align}
+S_u={}&(x^3\delta B\,u')'
++\big[4x^4(\delta B/x^2)'+8(N-1)x\big]u\nonumber\\
+&-\frac N{x^3}(V_\phi+8\phi)
+-\frac{3N\epsilon^2 x}{\sqrt{10}g^2}E_m,\\
+S_w={}&(x^{-5}\delta B\,w')'
+-\frac{4N\epsilon}{5x^5}(e^{-2w}-e^{3w})
++\frac{2N\epsilon^2 E_m}{5g^2x^3}.
+\end{align}
+Both inverses impose vanishing slow scalar mode or angular deformation at infinity, and zero flux at the horizon. The exact positive scalar Green kernel is
+\begin{align}
+y_0(x)&={}_2F_1(2/3,2/3;4/3;x^6),\quad
+y_1(x)={}_2F_1(2/3,2/3;1;1-x^6),\\
+\mathcal W&=\frac{2\Gamma(1/3)}{\Gamma(2/3)^2},\quad
+G_u(x,t)=\frac{y_0(\min\{x,t\})y_1(\max\{x,t\})}{\mathcal W}.
+\end{align}
+The normalized Wronskian is $x^3A_0(y_0'y_1-y_0y_1')=\mathcal W$; the hypergeometric equation and both ends are checked. The angular inverse is simpler:
+\begin{equation}
+(\mathcal A_w^{-1}S)(x)=\int_0^x\frac{s^5}{1-s^6}
+\left(\int_s^1 S(t)\dd t\right)\dd s.
+\end{equation}
+Iteration of these equations is the generating definition of the complete solution, not a one-step truncation or fit to numerical residuals.
+
+\subsubsection*{Strict full-domain contraction and regular horizon}
+Let $\mathcal B(x)=1-\log x$. Use weighted norms, with each displayed term taken in the supremum norm:
+\begin{align}
+\|u\|_U&=\|u/\mathcal B\|_\infty+\|xu'\|_\infty
++\|x^2A_0u''\|_\infty,\\
+\|w\|_W&=\|w/x^4\|_\infty+\|w'/x^3\|_\infty
++\|A_0w''/x^2\|_\infty .
+\end{align}
+Take functions twice continuously differentiable in the open interval with the stated bounds. Require continuous first-derivative traces and continuous zero weighted second-derivative traces at the horizon; sources are continuous in the interior and at the horizon. These are Banach spaces in the stated norms, and the fixed inverses preserve the traces. Source norms are $\sup|S_u|/x$ and $\sup x^3|S_w|$. The exact scalar barrier satisfies
+\begin{equation}
+\mathcal A_u\mathcal B=2x+8x^7-16x^7\log x\geq2x.
+\end{equation}
+By the positive Green kernel, or the maximum principle with Dirichlet cutoff $x=\delta$ and zero flux at the horizon followed by the limit, $|u|\leq\|S_u/x\|_\infty\mathcal B/2$. The flux $p u'$, $p=x^3A_0$, vanishes at both 0 and 1: a nonzero UV flux would generate the $x^{-2}$ mode excluded by the barrier. Integrating $(p u')'=16x^7u-S_u$ from each end gives $u'=O(x^{-1})$ at the UV and $O(1)$ at the horizon; the equation bounds the weighted second derivative. Thus $\mathcal A_u^{-1}$ is bounded from the source space to $U$. The angular double integral directly gives $w=O(x^4)$, $w'=O(x^3)$ and the weighted second-derivative bound, with horizon first-order trace. Neither inverse has a homogeneous kernel (positive scalar potential, or zero angular boundary and flux).
+For small $M=\|u\|_U+\|w\|_W$ and $\phi=x^4u$, the exact quadratures with $V(0)=-30,V_\phi(0)=0,K(0)=2,K_w(0)=0$ give uniform estimates
+\begin{align}
+|N-1|&=O(M^2x^8\mathcal B^2),\\
+|\delta B|&\leq C(|\epsilon|+\epsilon^2+M^2)x^2A_0,\\
+|\delta B'|&\leq C(|\epsilon|+\epsilon^2+M^2)x .
+\end{align}
+For example the curvature quadrature gives exactly $\tfrac12\epsilon x^2(1-x^4)$ and the fixed magnetic term gives $-3\epsilon^2 x^4(1-x^2)/(20g^2)$. The remaining quadratic terms are bounded by integration of $t^8\mathcal B(t)^2$; at the UV these are absorbed in the $x^2$ bound, and at the horizon the integration length $1-x$ supplies the $A_0$ bound. The same product-difference estimates hold for two inputs with uniform constants.
+Substitution into the actual $S_u,S_w$ places each term in its source space. For example $x^3\delta B u''=O((|\epsilon|+M^2)M x^3)$, $x^{-5}\delta B w''=O((|\epsilon|+M^2)M/x)$ and $x^{-3}(V_\phi+8\phi)=O(M^2x^5\mathcal B^2)$. The inhomogeneous sources have order $\epsilon^2x$ or $\epsilon^2x^{-3}$. Hence the fixed Green iteration $\mathcal T$ satisfies
+\begin{align}
+\|\mathcal T\|&\leq C(\epsilon^2+|\epsilon|M+M^2),\\
+\|\mathcal T(z)-\mathcal T(\tilde z)\|&\leq
+C(|\epsilon|+M+\tilde M)\|z-\tilde z\|.
+\end{align}
+Choose a sufficiently large constant $D$, then sufficiently small positive $\epsilon$. The ball of radius $D\epsilon^2$ maps into itself with strict contraction. The unique small-norm real solution follows by convergence from any initial value in the ball and depends analytically on $\epsilon$. This proves existence of a sufficiently small neighborhood; numerical examples below are not claimed to determine its explicit contraction radius.
+At the fixed point, $N>0$ and $B_f/A_0=1+O(\epsilon)$ imply $f>0$ throughout the open exterior and a simple horizon root. The actual flux integrals divided by the linearly vanishing $A$ give finite radial derivatives. Using the average form $[\int_x^1 f(t)\dd t]/(1-x)$ to bootstrap differentiability, all physical fields are smooth in an EF regular chart. The time function $t$ has a genuinely timelike gradient throughout the open exterior. The UV equations further give
+\begin{equation}
+u=\frac{3\epsilon^2}{16\sqrt{10}}\log x+u_0+O(x^2\mathcal B),\qquad
+w=\frac{\epsilon^2}{160}x^4+O(x^6\mathcal B).
+\end{equation}
+The logarithm is a forced fast mode set by the magnetic boundary source, not a free slow-mode source. With $N\to1$ and $f=r^2+\frac12+O(r^{-2})$ the boundary is genuinely ordinary timelike ALAdS$_7$. There is no exterior singularity, membrane or gluing; the horizon is compact $S^3\times S^2$, not asymptotically flat spherical. Regularity and positive two-derivative kinetic terms are not full linear stability.
+
+\subsubsection*{First nontrivial analytic response and numerical checks}
+Writing $u=\epsilon^2u_2+O(\epsilon^3)$ and $w=\epsilon^2w_2+O(\epsilon^3)$, the original Green kernel gives $u_2(x)=-3\int_0^1G_u(x,t)t\dd t/(8\sqrt{10})$ and direct integration gives
+\begin{align}
+w_2(x)&=\frac1{160}\left[\log(1+x^2+x^4)
+-\frac2{\sqrt3}\left(\arctan\frac{2x^2+1}{\sqrt3}-\frac\pi6\right)\right],\\
+w_2(1)&=\frac{\log3-\pi/(3\sqrt3)}{160}>0 .
+\end{align}
+The differential angular scale is physical: the boundary radii ratio is $\sqrt2$, while the horizon ratio $\sqrt2 e^{5w(1)/2}$ is strictly different at sufficiently large $h$. The scalar Green Wronskian and differential equation are independently checked at several points with 45-digit arithmetic, giving $u_2(1)\simeq-0.02368639325238686$.
+Independent shooting of the original nonlinear equations starts from the horizon Taylor data and reaches a physical UV cutoff. Both the UV and horizon cuts and error controls are changed. The table is a numerical check, not rigorous intervals or a proof of existence at every listed $h$:
+\begin{center}
+\begin{tabular}{rrrr}
+\toprule
+$h$ & $\phi_h/\epsilon^2$ & $w_h/\epsilon^2$ &$T$\\
+\midrule
+2&$-0.0208804123$&$0.0030680349$&$1.0341346342$\\
+5&$-0.0231845630$&$0.0030846122$&$2.4191312627$\\
+10&$-0.0235587655$&$0.0030868434$&$4.7905608029$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The two cutoff choices differ by less than $2\times10^{-13}$ in the scaled horizon data. This is observed numerical consistency, not certified global error. The contraction and physical exterior argument are independent of the numerical values.
+
+\subsubsection*{Prior art and scope}
+Merons as half-pure-gauge $SU(2)$ connections and their gravitational mechanism are known. Canfora--Oh--Salgado-Rebolledo \cite{arXiv1710_00133}, Sec. IV.D, Eqs. (54)--(58), take an actually constant $S^3$ radius in pure EYM. Page 12 suggests a seven-dimensional black brane and leaves a regular nonconstant warp open. That theory has neither this supergravity potential nor the self-dual three-form. The known five-dimensional meron black holes \cite{arXiv0908_0131,arXiv1812_11231} do not have the present $S^3\times S^2$ horizon and seven-dimensional tensor constraint. The recent seven-dimensional supergravity precedent \cite{arXiv2610_24084}, Eqs. (155)--(158), has a maximal $SO(5)$ Wu horizon, active three-form field strengths and different scalar data; Appendix E's analytic $H^3\times H^2$ BPS flow is a different negative-curvature double twist, not our positive-curvature nonextreme meron at the fixed equal-Ricci boundary.
+Earlier thermal wrapped NS5 configurations \cite{arXivhep_th_0210048} have a Hagedorn end and different gauging, not an ordinary timelike AdS$_7$ boundary. The recent seven-dimensional KSE classification \cite{arXiv2610_31191} does not supply this nonextremal solution. The conservative contribution is therefore an explicit complete global nonextremal realization with genuine non-Abelian magnetic source, varying angular geometry and scalar in the fixed published seven-dimensional gauged theory. Public-paper and four GitHub repository-metadata searches (HTTP 200, zero results) found no identical complete fields; they do not exhaust all text or nonlocal transformations. We claim neither absolute priority, finite closed form, full stability nor BPS.
+
+\subsection{Finite-temperature hyperbolic-product black holes in maximal gauged supergravity}
+\label{sol:S80}
+The BPS product configuration is known, but this finite-temperature construction has an independent warp anisotropy and running scalar at fixed boundary conditions. It is an analytic existence result, not a finite closed form. For the closest comparisons, see \cite{arXiv2610_24084,arXivhep_th_0109039}.
+
+\subsubsection*{Fixed theory and all fields}
+Gauntlett--Kim \cite{arXivhep_th_0109039}, Eqs. (4.1--4.8), give the same twist and AdS$_2\times H^3\times H^2$ fixed point; Appendix E of Gibson--Günel--Pope \cite{arXiv2610_24084}, Eqs. (213--230), already gives the complete BPS flow. We do not claim either. Keep their $g=2m>0$, scalar matrix $\Pi$, five massive three-forms and fixed non-Abelian gauge connection, and solve the finite-temperature second-order equations at the same UV sources.
+\begin{align}
+2\mathcal L={}&[R+V/2-P^2-\hat G^2/2-m^2\hat S^2]\mathrm{vol}_7\nonumber\\
+ &-6mS_A\wedge DS^A+\sqrt3\epsilon_{ABCDE}S^A\wedge G^{BC}\wedge G^{DE}+\mathcal L_{\rm CS},\\
+ V={}&m^2(T^2-2\operatorname{tr}T^2),\qquad
+ \Pi=\operatorname{diag}(e^{2\lambda},e^{2\lambda},e^{2\lambda},e^{-3\lambda},e^{-3\lambda}).
+\end{align}
+Hats denote the original dressed combinations $\Pi\Pi G,\Pi^{-1}S$. Let $\gamma_i$ be oriented compact hyperbolic three- and two-manifolds (torsion-free cocompact quotients), normalized by $\operatorname{Ric}(\gamma_i)=-\gamma_i$, i.e. sectional curvature $-1/2,-1$. Keep the original twist $2mB=\omega(\gamma_1)\oplus\omega(\gamma_2)$. In volume-radius gauge set
+\begin{align}
+ ds^2&=-e^{2\delta} f\dd t^2+\frac{\dd r^2}{f}
+ +e^{2C}\gamma_1+e^{2D}\gamma_2,\quad
+ e^{2C}=\tfrac12 r^2e^{4\sigma/5},\quad e^{2D}=r^2e^{-6\sigma/5}.
+\end{align}
+In the physical orthonormal coframe $e^a$, with $a=1,2,3$ in the first block, the original undressed three-forms are
+\begin{equation}
+ S^a=-\frac{e^{4\lambda-2C-2D+\delta}}{4\sqrt3 m^4}
+      \dd t\wedge\dd r\wedge e^a,\qquad S^4=S^5=0 .
+\end{equation}
+The constant-curvature coefficients $g_i$ of the two dressed curvature blocks (not gauge couplings) and magnitude $s$ of the dressed three-forms are
+\begin{equation}
+ g_1=-\frac{e^{4\lambda-2C}}{4m},\quad
+ g_2=-\frac{e^{-6\lambda-2D}}{2m},\quad
+ s=\frac{e^{2\lambda-2C-2D}}{4\sqrt3m^4}.
+\end{equation}
+Ordinary component/wedge conventions give the three-form mass variation factor $2\cdot3!=12$. Choose orientation so that $*_7S$ has the sign of the magnetic source. Here $DS=0$, and the actual angular $\epsilon GG$ contraction is $8G_1G_2 *_5e^a$ in the first block (undressed coefficients here), zero in the second. The amplitude is thus fixed, agreeing with \cite{arXivhep_th_0109039}, Eq. (4.4), and \cite{arXivhep_th_0005137}, Eq. (5), instead of a literal factor-two issue in \cite{arXiv2610_24084}, Eq. (12). The original YM equation has vanishing $DS,S\wedge S,G^3$ terms; $D*_7\hat G=0$ (parallel angular curvature and a duplicated radial differential), while $D*_7\hat S=0$ follows from the first Bianchi identity. All original scalar sources are isotropic within each block, with no other traceless or mixed sources. Only the relative block scalar has a nontrivial equation.
+
+\subsubsection*{Original second-order equations and restricted rigidity}
+The original action gives $P^2=30(\partial\lambda)^2$, $\hat G^2=12g_1^2+4g_2^2$, $\hat S^2=-18s^2$, and $V=m^2(3e^{-8\lambda}+12e^{2\lambda})$. Write $X=\hat G^2$, $Y=\hat S^2$, $Z=-(V+X+4m^2Y)/10$. The original mixed Einstein components are
+\begin{align}
+ R^t_t&=Z-18m^2s^2,\quad R^r_r=R^t_t+30f\lambda_r^2,\nonumber\\
+ R^a_a&=Z+4g_1^2-6m^2s^2,\quad R^\alpha_\alpha=Z+2g_2^2 .
+\end{align}
+The independent scalar variation must hold the undressed $S$ fixed, rather than substitute its solution into only the mass term and lose the source. It gives
+\begin{equation}
+ \Box\lambda=\frac{m^2}{5}(e^{-8\lambda}-e^{2\lambda})
+     +\frac45g_1^2-\frac25g_2^2+\frac65m^2s^2.
+\end{equation}
+The angular curvatures are $K_1=-e^{-2C}$, $K_2=-e^{-2D}$; geometry gives $R^a_a=K_1-\Box C$ and $R^\alpha_\alpha=K_2-\Box D$, whose difference determines $\Box\sigma$. The mean angle equation and $rr-tt$ determine $f,\delta$. The remaining $tt$ equation is not an extra assumption: if the angular residual vanishes and the $rr-tt$ residual is zero, the trace-reversed residual has $E_t=E_r=E$. The Einstein residual then has angular entries $-E$ only. With true matter equations on shell, the radial contracted Bianchi identity gives $(3C_r+2D_r)E=5E/r=0$. The ODEs are sufficient.
+Locking $\sigma=5\lambda$, subtraction of five times the scalar equation from the angular difference gives an algebraic relation
+\begin{equation}
+ K_1-K_2-8g_1^2+4g_2^2-m^2(e^{-8\lambda}-e^{2\lambda})=0 .
+\end{equation}
+Set $H=e^{10\lambda}$ and $r=\rho H^{1/5}$ with the actual fixed UV scale ratio $1:2$. The relation gives $H=1+(m\rho)^{-2}$. This is the known BPS shape of \cite{arXiv2610_24084}, Eq. (229), with radial and temporal blocks $-H^{4/5}F_0\dd t^2+H^{-6/5}\dd\rho^2/F_0$, $F_0=m^2\rho^2(H-2)^2/4$. The angular factors are $e^{2C}=\rho^2H^{4/5}/2$, $e^{2D}=\rho^2H^{-1/5}$, with $e^{2f_0}=1/4$. All five original equations vanish symbolically.
+With $\lambda,\sigma$ fixed, $rr-tt$ fixes identical $\delta$, while the mean angular equation admits only a difference $\Delta f=c e^{-\delta}/r^4$. The angular difference further requires $c(r\sigma_r)'=0$. Direct calculation gives $\partial_\rho(r\sigma_r)=50m^2\rho/(5m^2\rho^2+3)^2>0$, implying $c=0$. Thus no nonextremal continuation retains this locked shape. This concerns only the chosen twist, UV scale ratio and scalar lock, not a general no-go.
+
+\subsubsection*{Two Green mother kernels}
+Evolve both fields independently. Put $z=r/r_h\ge1$, $\varepsilon=(mr_h)^{-2}$, $f=m^2r_h^2F$, primes denoting $z$ derivatives. The scaled variables $a=g_1^2/m^2,b=g_2^2/m^2,c=s^2$ are
+\begin{align}
+ a&=\frac{\varepsilon^2 e^{8\lambda-8\sigma/5}}{4z^4},\quad
+ b=\frac{\varepsilon^2 e^{-12\lambda+12\sigma/5}}{4z^4},\quad
+ c=\frac{\varepsilon^4 e^{4\lambda+4\sigma/5}}{12z^8},\\
+ K&=-\tfrac15(6e^{-4\sigma/5}+2e^{6\sigma/5}),\nonumber\\
+ E&=\tfrac{12a+4b}{10}+\tfrac{18c}{5}
+       -\tfrac{3e^{-8\lambda}+12e^{2\lambda}}{10},\\
+ \delta(z)&=-\int_z^\infty u\left(6\lambda'^2+\tfrac6{25}\sigma'^2\right)\dd u,\\
+ \mathcal P(z)&=e^\delta z^5F=\int_1^z e^\delta(\varepsilon u^3 K-u^5 E)\dd u,\\
+ (\mathcal P\sigma')'&=z^5e^\delta S_\sigma,\qquad(\mathcal P\lambda')'=z^5e^\delta S_\lambda,\\
+ S_\sigma&=\varepsilon z^{-2}(e^{6\sigma/5}-2e^{-4\sigma/5})-4a+2b+6c,\\
+ S_\lambda&=(e^{-8\lambda}-e^{2\lambda})/5+4a/5-2b/5+6c/5 .
+\end{align}
+Here $\mathcal P(1)=0$ fixes the physical horizon, not an adjustable mass constant. At infinity $\sigma\to0$. The scalar mass is $m_s^2\ell^2=-8$ ($\ell=2/m$, not BF saturation); in standard $\Delta=4$ quantization impose $\lim z^2\lambda=\varepsilon/10$, exactly the known BPS physical source. There is no independent freely adjustable magnetic or three-form source.
+Let $p=(z^7-z)/4$, $\Delta_p=\mathcal P-p$, $w=z^2\lambda$, and $p_w=(z^3-z^{-3})/4$. For each input pair compute $\delta,\mathcal P$ above, and form
+\begin{align}
+ J_s&=z^5e^\delta S_\sigma,&Q_s&=-\Delta_p\sigma',\\
+ J_w&=z^3(e^\delta S_\lambda+2\lambda)-2z^{-3}\Delta_p\lambda',
+ &Q_w&=-z^{-2}\Delta_p\lambda'.
+\end{align}
+The two actual inverses are (the $w_{\rm new}$ inside the second equation is the unknown output, solved by the Neumann series below)
+\begin{align}
+ \sigma_{\rm new}(z)&=-\int_z^\infty\frac{\int_1^u J_s(v)\dd v+Q_s(u)}{p(u)}\dd u,\\
+ w_{\rm new}(z)&=\frac{\varepsilon}{10}
+ -\int_z^\infty\frac{\int_1^u[v^{-5}w_{\rm new}(v)+J_w(v)]\dd v+Q_w(u)}{p_w(u)}\dd u,\\
+ \lambda_{\rm new}&=w_{\rm new}/z^2 .
+\end{align}
+The key identities are $z^{-2}[(p\lambda')'+2z^5\lambda]=(p_w w')'-z^{-5}w$ and $-z^{-2}(\Delta_p\lambda')'=Q_w'-2z^{-3}\Delta_p\lambda'$. Neither the scalar mass nor the true boundary flux has been discarded. At the horizon $Q_s=Q_w=0$, and the zero-flux inner integrals start at the actual $z=1$.
+
+\subsubsection*{Explicit global contraction and regularity}
+Use the complete weighted $C^1[1,\infty)$ norm $\|v\|=\max(\sup z^2|v|,\sup z^3|v'|)$ on each field, and the larger norm for the pair. The inner scalar linear operator $\mathcal A w=\int_z^\infty p_w^{-1}(u)\int_1^u v^{-5}w(v)\dd v\dd u$ has ordinary sup norm at most $1/2$, since $(1-u^{-4})/(1-u^{-6})\le1$. Thus $(1+\mathcal A)^{-1}$ is an absolutely convergent Neumann series. For $|J_w|\le B/z$ and $|Q_w|/p_w\le C_q z^{-3}$, use $y/(1-e^{-6y})\le y+1/6$ ($y=\log z$) to obtain
+\begin{align}
+ \sup|w_{\rm new}|&\le2|w_\infty|+8B/3+C_q,\\
+ \sup z|w_{\rm new}'|&\le\sup|w_{\rm new}|+2B+C_q,\\
+ \|\lambda_{\rm new}\|&\le6|w_\infty|+10B+4C_q.
+\end{align}
+If $|J_s|\le B_s z^3$ and $|Q_s|/p\le C_s z^{-3}$, the massless-angle inverse gives $\|\sigma_{\rm new}\|\le B_s+C_s$. These bounds also control the continuous quotient limits at $z=1$.
+Take $0<\varepsilon\le10^{-6}$, ball radius $R=10\varepsilon$, and input distance $d$. The following deliberately conservative estimates hold on the whole real exterior, and by absolute values in a small complex neighborhood. All exponential arguments have magnitude at most $15R+1.56R^2<1/1001$, hence exponential bound $1.001$; Taylor remainders and derivatives are bounded likewise.
+\begin{align}
+ |\delta|&\le1.56R^2z^{-4},&
+ |\delta_1-\delta_2|&\le3.12Rdz^{-4},\\
+ |E+1.5|&\le13R^2z^{-4}+\varepsilon^2z^{-4},&
+ |E_1-E_2|&\le(25R+7\varepsilon^2)dz^{-4},\\
+ |\Delta_p|/p&\le3\varepsilon z^{-2},&
+ |\Delta_{p,1}-\Delta_{p,2}|/p
+ &\le100(\varepsilon+R)dz^{-4}.
+\end{align}
+For the last line directly integrate the difference from the planar $p$: the absolute integrand is bounded by $2\varepsilon z^3+(16R^2+\varepsilon^2)z$, and its Lipschitz difference by $(3\varepsilon+30R+8\varepsilon^2)dz$. Use $\int_1^z v^3\dd v/p\le z^{-2}$ and $\int_1^z v\dd v/p\le2z^{-4}$. The linear term in the potential portion of $E$ cancels, the derivative bound for $K$ is 2, and the magnetic/three-form terms scale as $\varepsilon^2 z^{-4},\varepsilon^4 z^{-8}$. Thus closeness to the planar black hole is proved rather than assumed.
+Substitution into the true sources and product bounds (notably $e^{-8\lambda}-e^{2\lambda}+10\lambda=O(\lambda^2)$) gives
+\begin{align}
+ B_s&=2\varepsilon,& C_s&=3\varepsilon R,\
+ B&=8R^2+\varepsilon^2+2\varepsilon R,& C_q&=3\varepsilon R .
+\end{align}
+Corresponding difference bounds may be taken as $5\varepsilon d,4\varepsilon d,20(R+\varepsilon)d,4\varepsilon d$. For example the derivative bound for the leading nonlinear scalar remainder is $13.62R$, and adding the redshift, magnetic and divergence pieces keeps the $J_w$ difference below $20(R+\varepsilon)d$; the $Q$ bound uses $3\varepsilon+100(\varepsilon+R)R<4\varepsilon$. Both outputs remain in the $R$ ball, and the map has Lipschitz constant at most
+\begin{equation}
+ \max\{9\varepsilon,200(R+\varepsilon)+16\varepsilon\}
+ \le0.002216<1.
+\end{equation}
+Banach's theorem gives a unique small-ball solution for each horizon radius in this domain. The iteration and inner Neumann inverse provide a convergent integral representation across the entire exterior. Analytic parameter dependence follows from the analytic implicit function theorem for the same bounded integral and exponential maps. We claim neither global uniqueness outside this ball nor continuation down to the BPS endpoint.
+For the true solution $\mathcal P/p\ge1-3\varepsilon>0$; the horizon has a simple zero with $F'(1)>0$. The original fluxes $\mathcal P\sigma',\mathcal P\lambda'$ are integrals of smooth source functions starting at 1. Division by the likewise integrated $\mathcal P$ cancels their common $z-1$. Starting from continuous fields, repeated differentiation gives smoothness. More explicitly, fix $\sigma_h,\lambda_h,\delta_h$ and take the two field derivatives as unknowns in a small complex disk about $z=1$; recover field values and $\delta$ by initial-value integration. The three integrals divided by $z-1$ are analytic path averages, and the denominator is positive and nonzero at the center. Their ratios define the local derivative map whose input-derivative dependence is $O(|z-1|)$ (all fields and redshift obtained by initial-value integration), hence a contraction on a sufficiently small disk. Its analytic solution agrees with the real regular-flux solution by the same local uniqueness and extends inside the horizon.
+Advanced coordinates $\dd v=\dd t+e^{-\delta}\dd r/f$ give $-e^{2\delta}f\dd v^2+2e^\delta\dd v\dd r$, with the three-forms still proportional to $\dd v\wedge\dd r$. The compact sections have no orbifold; the connection and three-forms patch through the same frame bundle. Each oriented hyperbolic factor is spin, and the standard twist requires no extra shell. In the exterior $t$ is global time; causal rays satisfy $\dd r/\dd v\le e^\delta f/2$. There is no outward future crossing from inside and outgoing exterior rays reach the conformal boundary, so this is an event horizon. At infinity $F\sim z^2/4,\delta=O(z^{-4})$. The Green equations give $\lambda=\varepsilon/(10z^2)+O(z^{-4}\log z)$ and $\sigma=\varepsilon/(2z^2)+O(z^{-4}\log z)$. The ordinary timelike ALAdS$_7$ boundary is $-m^2\dd t^2/4+\gamma_1/2+\gamma_2$; standard subleading logarithms are allowed.
+\subsection{Gauss--Bonnet--Maxwell black holes with tensorial magnetic compensation}
+\label{sol:S22}
+Positive-curvature product examples and their complete-screening corner belong to one historical family; the compact negative-curvature extension is not a positive rescaling. Radial screening of Weyl terms is known, whereas the angular magnetic and Weyl tensors here are separately anisotropic. For the closest comparisons, see \cite{arXiv1006_3604}.
+
+\subsubsection*{Theory and complete solution}
+An Einstein horizon alone generally does not suffice in Gauss--Bonnet gravity. The Dotti--Gleiser vacuum condition \cite{arXivhep_th_0508118} requires isotropic Weyl-square tensor. Retaining the standard fixed action, without nonminimal couplings or interfaces, we ask whether physical Maxwell stress can compensate this obstruction.
+\begin{align}
+ I&=\frac1{16\pi G_D}\int\dd^Dx\sqrt{-g}
+ \left[R-2\Lambda+\alpha\mathcal L_{\rm GB}-\frac14 F^2\right],\\
+ \mathcal L_{\rm GB}&=R^2-4R_{\mu\nu}R^{\mu\nu}
+ +R_{\mu\nu\rho\sigma}R^{\mu\nu\rho\sigma},\\
+ \Lambda&=-\frac{n(n+1)}{2\ell^2},\quad
+ D=n+2=d+4,\quad d\ge3,\quad
+ \alpha>0,\quad \bar\alpha=\alpha(n-1)(n-2).
+\end{align}
+\begin{align}
+ G_{\mu\nu}+\Lambda g_{\mu\nu}+\alpha H_{\mu\nu}
+ &=\tfrac12(F_{\mu\rho}F_\nu{}^\rho-\tfrac14 g_{\mu\nu}F^2),\\
+ H_{\mu\nu}&=2(RR_{\mu\nu}-2R_{\mu\rho}R^\rho{}_\nu
+ -2R_{\mu\rho\nu\sigma}R^{\rho\sigma}\nonumber\\
+ &\quad+R_{\mu\rho\sigma\lambda}R_\nu{}^{\rho\sigma\lambda})
+ -\tfrac12g_{\mu\nu}\mathcal L_{\rm GB},\\
+ \dd F&=0,\qquad \dd *F=0 .
+\end{align}
+Let $\kappa\ne0$ and $\epsilon=\operatorname{sgn}\kappa$. On compact $\Sigma_2\times\Sigma_d$, use
+\begin{align}
+ h_2&=\frac{d\Omega^2_{2,\epsilon}}{|\kappa|},\qquad
+ h_d=\frac{d-1}{|\kappa|}d\Omega^2_{d,\epsilon},\\
+ {\rm Ric}(h_i)&=\kappa h_i,\qquad K=\frac{\kappa}{n-1}.
+\end{align}
+For positive curvature take spheres, for negative curvature compact oriented hyperbolic quotients. Let $\omega_2$ be the area form of $h_2$. The independent integration parameters are $\mu,Q$; magnetic amplitude $p$ is set by theory and boundary geometry. The complete solution is
+\begin{align}
+ ds^2&=-f(r)dt^2+\frac{dr^2}{f(r)}+r^2(h_2+h_d),\quad
+ F=\frac{Q}{r^n}\dd r\wedge\dd t+p\,\omega_2,\\
+ p^2&=8\alpha\kappa^2\frac{d-2}{d-1},\quad
+ \mathcal D=\frac{4\alpha\kappa^2}{(n-3)^2(n-1)},\quad
+ q_e=\frac{Q^2}{2n(n-1)},\\
+ f&=K+\frac{r^2}{2\bar\alpha}\bigl(1-\sqrt{\Delta(r)}\bigr),\label{S22:sol}\\
+ \Delta(r)&=1-\frac{4\bar\alpha}{\ell^2}
+ +4\bar\alpha\left(\frac{\mu}{r^{n+1}}-\frac{\mathcal D}{r^4}
+                          -\frac{q_e}{r^{2n}}\right).
+\end{align}
+This is the noncritical Einstein branch; require $1-4\bar\alpha/\ell^2>0$. In the continuous classical $\alpha\to0$ limit, $p,\mathcal D\to0$, giving the ordinary electric Einstein solution on the Einstein product. The supporting magnetic field is of order $\sqrt\alpha$, not an independently adjustable fixed magnetic charge in an $\alpha$ perturbation.
+
+\subsubsection*{Derivation from the original equations}
+The Maxwell equations follow because the magnetic area form is parallel and radial electric density $r^nF_{rt}$ constant. For gravity, use the diagonal sectional-curvature matrix $X_{ab}=R_{ab}{}^{ab}$ in an orthonormal frame (no sum), with time/radial indices $0,1$ and blocks $A,B$.
+\begin{align}
+ X_{01}&=-f''/2,& X_{0i}=X_{1i}&=-f'/(2r),\\
+ X_{ij}&=(\kappa-f)/r^2\quad(i,j\in A),\\
+ X_{ij}&=(\kappa/(d-1)-f)/r^2\quad(i,j\in B),\\
+ X_{ij}&=-f/r^2\quad(i\in A,j\in B).
+\end{align}
+The original mixed Einstein and Lanczos eigenvalues are
+\begin{align}
+ G^a{}_a&=-\sum_{\substack{i<j\\ i,j\ne a}}X_{ij},\\
+ H^a{}_a&=-4\sum_{\substack{i<j<k<l\\i,j,k,l\ne a}}
+ (X_{ij}X_{kl}+X_{ik}X_{jl}+X_{il}X_{jk}).
+\end{align}
+These are the original tensors without imposed isotropy. Their two angular eigenvalue differences are
+\begin{equation}
+ G^A{}_A-G^B{}_B=0,\qquad H^A{}_A-H^B{}_B=
+ \frac{4\kappa^2(d-2)}{(d-1)r^4}.
+\end{equation}
+The Maxwell half-stress difference is $p^2/(2r^4)$, fixing the magnetic amplitude. Neither tensor is separately isotropic: this is the principal mechanism. The original time and radial equations coincide and reduce to
+\begin{align}
+ G^t{}_t&=-\frac n{2r^n}[r^{n-1}(K-f)]',\\
+ H^t{}_t&=-\frac{n(n-1)(n-2)}{2r^n}[r^{n-3}(K-f)^2]'
+     -\frac{\mathcal W^2}{2r^4},\\
+ \mathcal W^2&=C_{ijkl}[h]C^{ijkl}[h]
+   =\frac{4d^2\kappa^2}{(d-1)(d+1)},\\
+ 0&=\left[r^{n-1}(K-f)+\bar\alpha r^{n-3}(K-f)^2
+ +r^{n+1}/\ell^2+\mathcal D r^{n-3}+q_er^{1-n}\right]'.
+\end{align}
+Here $\mathcal D=(\alpha\mathcal W^2-p^2/2)/[n(n-3)]$. Integration gives $\mu$ and the Einstein branch of the quadratic is \eqref{S22:sol}. The remaining angular equations follow from the verified difference and covariant conservation of the full EOM residual $E^a{}_b$:
+\begin{equation}
+ (E^r{}_r)'+\frac n r E^r{}_r-\frac{2E^A{}_A+dE^B{}_B}{r}=0.
+\end{equation}
+Both angular residuals consequently vanish, rather than being discarded. Code verifies all original tensors at symbolic arbitrary dimension and separately contracts the full coordinate Riemann, Lanczos and Maxwell tensors in three actual spherical/hyperbolic examples.
+
+\subsubsection*{Global flux, exterior regularity and extremality}
+A compact $U(1)$ bundle requires $ep\,\operatorname{Vol}(h_2)/(2\pi)\in\mathbb Z$, where $e$ is the fixed elementary charge. On a positive-curvature $S^2$ this is $2ep/|\kappa|\in\mathbb Z$, and on a negative-curvature surface of genus $g_\Sigma$ it is multiplied by $(g_\Sigma-1)$. The supporting flux is a fixed bundle sector, not an arbitrary continuous variation at fixed boundary data. $Q$ is a separate classical electric charge (microscopic quantization can be imposed separately). Standard magnetic patches and $A_t=\frac{Q}{n-1}(r_h^{1-n}-r^{1-n})$ give a regular horizon gauge.
+\medskip
+
+At $r_h>0$, the horizon mass equation is
+\begin{equation}
+ \mu=\mathcal M(r_h),\qquad
+ \mathcal M(r)=\frac{r^{n+1}}{\ell^2}+Kr^{n-1}
+ +(\bar\alpha K^2+\mathcal D)r^{n-3}+q_er^{1-n}.
+\end{equation}
+For $K>0$ and $q_e>0$, $r^n\mathcal M'$ is a strictly increasing polynomial in positive powers of $r$ minus a positive constant, with a unique mass minimum. For $q_e=0$ the mass is strictly increasing. The following sufficient conditions ensure the entire exterior, rather than just a regular local root:
+\begin{align}
+ \mathcal M'(r_h)&\ge0,\quad \mu>0,\quad 1+2\bar\alpha K/r_h^2>0,\\
+ 1-4\bar\alpha/\ell^2-4\bar\alpha(\mathcal D/r_h^4+q_e/r_h^{2n})&>0,\label{S22:dom}\\
+ K<0:\qquad r_h^2&\ge |K|\ell^2 .
+\end{align}
+The last condition makes $r^n\mathcal M'$ strictly increasing for $r\ge r_h$ even for $K<0$. Equation \eqref{S22:dom} lower bounds $\Delta(r)$ throughout the exterior. The quadratic relation $\mathcal M(r)-\mu=r^{n-1}(1+2\bar\alpha K/r^2)f-\bar\alpha r^{n-3}f^2$ and chosen square-root branch ensure $f>0$ for $r>r_h$, without additional outer horizons or branch singularities. Ingoing EF coordinates $v=t+\int dr/f$ give a regular metric and smooth $F=Q/r^n dr\wedge dv+p\omega_2$. The exterior has global time $t$, with finite curvature and fields. It is asymptotically locally AdS,
+\begin{equation}
+ \ell_{\rm eff}^{-2}=\frac{1-\sqrt{1-4\bar\alpha/\ell^2}}{2\bar\alpha}.
+\end{equation}
+The linear Newton coefficient of this asymptotic Einstein branch is positive, $\sqrt{1-4\bar\alpha/\ell^2}>0$, which does not by itself prove full EGB hyperbolicity or dynamical stability.
+\medskip
+
+Extremal solutions:
+\begin{align}
+ q_{e,\mathrm{ext}}&=\frac1{n-1}\left[\frac{n+1}{\ell^2}r_h^{2n}
+ +(n-1)Kr_h^{2n-2}
+ +(n-3)(\bar\alpha K^2+\mathcal D)r_h^{2n-4}\right],\\
+ f''(r_h)&=\frac{\mathcal M''(r_h)}{r_h^{n-1}(1+2\bar\alpha K/r_h^2)}>0,\qquad
+ L_{\rm AdS_2}^2=\frac2{f''(r_h)}.
+\end{align}
+Under \eqref{S22:dom}, a smooth extremal horizon has AdS$_2\times\Sigma_2\times\Sigma_d$ near-horizon geometry; no SUSY claim is made. For $\bar\alpha/\ell^2<(n-1)/(8n)$, sufficiently large $r_h$ permits both extremal and nonextremal members of this domain. Choose one exact quantized theory: $D=7,\alpha=1/16,\ell=10,\kappa=1,e=1,r_h=4,p=1/2$, giving unit magnetic Chern number. For a nonextremal member $q_e=403008/25$, $\mu=16893/100$; for the extremal member $q_e=806016/25$, $\mu=2319/10$, $L_{\rm AdS_2}^2=10480/5647$. The two analytic lower bounds on $\Delta$ are $189173/204800$ and $71891/81920$. Both are regular configurations in the same fixed theory.
+\subsubsection{Complete-screening Kähler product member}
+\label{sol:S23}
+This is a concrete higher-dimensional specialization of the immediately preceding tensor-compensation family. It is not counted as an independent construction.
+
+\subsubsection*{Fixed theory and full tensor compensation}
+Retain exactly the action in section~\ref{sol:S22}, changing no interactions. Let $D=n+2$, $n>3$, $\alpha>0$, $\bar\alpha=\alpha(n-1)(n-2)$, $\Lambda=-n(n+1)/(2\ell^2)$. Consider a compact Einstein base $h$ with Ricci eigenvalue $\kappa=(n-1)K$:
+\begin{align}
+ I&=\frac1{16\pi G_D}\int\dd^Dx\sqrt{-g}
+       (R-2\Lambda+\alpha\mathcal L_{\rm GB}-\tfrac14 F^2),\\
+ \mathcal L_{\rm GB}&=R^2-4R_{\mu\nu}R^{\mu\nu}+R_{\mu\nu\rho\sigma}R^{\mu\nu\rho\sigma},\\
+ ds^2&=-fdt^2+\dd r^2/f+r^2h,\qquad
+ {\rm Ric}(h)=\kappa h,\qquad
+ F=\frac{Q}{r^n}\dd r\wedge\dd t+\mathcal F .
+\end{align}
+Here $\mathcal F$ is a closed, coclosed two-form on $h$; it need not be initially isotropic or even parallel. The original Maxwell equations $\dd F=\dd *F=0$ follow immediately. On the base (not the full spacetime) define $\mathsf W^i{}_j=C^{iabc}C_{jabc}$, $\mathcal W^2=\mathrm{tr}\mathsf W$, and the magnetic endomorphism $\mathsf P^i{}_j=\mathcal F^{ik}\mathcal F_{jk}$.
+\medskip
+
+The original Einstein equations are $G+\Lambda g+\alpha H=\tfrac12 T_F$, with the standard Lanczos tensor. The angular Riemann tensor in the orthonormal warped frame is $r^{-2}[C_{ij}{}^{kl}+(K-f)\delta_{ij}^{kl}]$; the time/radial curvatures equal those of section~\ref{sol:S22}. Since all contractions of Weyl vanish, the angular traceless Lanczos part and time equation are
+\begin{align}
+ (G^i{}_j)^{\mathrm{TF}}&=0,\qquad
+ (H^i{}_j)^{\mathrm{TF}}=\frac2{r^4}(\mathsf W^i{}_j)^{\mathrm{TF}},\\
+ G^t{}_t&=-\frac n{2r^n}[r^{n-1}(K-f)]',\\
+ H^t{}_t&=-\frac{n(n-1)(n-2)}{2r^n}[r^{n-3}(K-f)^2]'
+                          -\frac{\mathcal W^2}{2r^4}.
+\end{align}
+The angular Maxwell half-stress TF part is $(\mathsf P^i{}_j)^{\rm TF}/(2r^4)$. Therefore the exact condition is
+\begin{equation}
+ \mathsf P^i{}_j=4\alpha\mathsf W^i{}_j+B\,\delta^i_j,\qquad B=\text{constant}.\label{S23:pair}
+\end{equation}
+Taking the trace gives $\mathcal F^2=4\alpha\mathcal W^2+nB$. Geometric and magnetic terms then combine pointwise to a constant in the original $tt$ and $rr$ equations; individual invariants need not be constant. The complete first integral and solution are
+\begin{gather}
+ r^{n-1}(K-f)+\bar\alpha r^{n-3}(K-f)^2+
+ \frac{r^{n+1}}{\ell^2}+\mathcal D r^{n-3}+q_e r^{1-n}=\mu,\\
+ \mathcal D=\frac{\alpha\mathcal W^2-\mathcal F^2/4}{n(n-3)}
+                  =-\frac{B}{4(n-3)},\quad q_e=\frac{Q^2}{2n(n-1)},\\
+ f=K+\frac{r^2}{2\bar\alpha}
+ \left[1-\sqrt{1-\frac{4\bar\alpha}{\ell^2}
+ +4\bar\alpha\left(\frac{\mu}{r^{n+1}}
+ -\frac{\mathcal D}{r^4}-\frac{q_e}{r^{2n}}\right)}\right].\label{S23:f}
+\end{gather}
+All cross residuals vanish in the warped product. The angular TF part is solved by \eqref{S23:pair}; its trace follows from original covariant conservation and $E^t{}_t=E^r{}_r=0$. Thus all EOM, not only radial components, hold. This compensation applies to general Einstein bases when a real harmonic magnetic two-form satisfies \eqref{S23:pair}. A necessary algebraic test is nonnegative $\mathsf P$ with every nonzero eigenvalue of even multiplicity, since it is the square of a skew form. In odd base dimension complete screening $B=0$ therefore requires a zero Weyl-square eigenvector.
+\medskip
+
+For $B=0$, $\mathcal D=0$, and $f$ is identical to the constant-curvature purely electric Einstein--Gauss--Bonnet solution with the same $K$. Even in the original bulk Lagrangian the combination $\alpha\mathcal W^2/r^4-\mathcal F^2/(4r^4)$ vanishes pointwise. This is complete scalar and angular-tensor screening, not elimination of the horizon geometry or field by a coordinate change.
+
+\subsubsection*{Construction with unequal Kähler factors}
+Let $h=\prod h_i$, each factor a Kähler space of constant holomorphic sectional curvature and complex dimension $m_i$, with $n=2\sum m_i$ and common $\kappa\ne0$. For positive curvature use CP$^{m_i}$, for negative curvature compact oriented CH$^{m_i}$ quotients. In a real orthonormal frame with complex structure $J$,
+\begin{align}
+ R^{(i)}_{abcd}&=k_i[\delta_{ac}\delta_{bd}-\delta_{ad}\delta_{bc}
+       +J_{ac}J_{bd}-J_{ad}J_{bc}+2J_{ab}J_{cd}],\\
+ k_i&=\frac{\kappa}{2(m_i+1)},\qquad
+ w_i=\frac{R^{(i)}_{a b c d}R^{(i)a b c d}}{2m_i}
+           =\frac{4\kappa^2}{m_i+1}.
+\end{align}
+Thus $\mathsf W_i=w_i-2\kappa^2/(n-1)$ is the Weyl-square eigenvalue on block $i$. Choose parallel forms
+\begin{align}
+ \mathcal F=\sum p_i\omega_i,\qquad
+ p_i^2=4\alpha w_i+P_0,\qquad
+ B=P_0+\frac{8\alpha\kappa^2}{n-1}.
+\end{align}
+The common $P_0$ controls the classical magnetic amplitude, subject to $p_i^2\ge0$. Differences are fixed by the EOM. Complete screening takes $P_0=-8\alpha\kappa^2/(n-1)$, i.e.
+\begin{equation}
+ p_i^2=8\alpha\kappa^2\left[\frac2{m_i+1}-\frac1{n-1}\right].
+\end{equation}
+In an unequal-dimensional product, $w_i-w_j\ne0$, so $\mathsf W$ is not isotropic. A genuine compact $U(1)$ bundle also imposes quantization: the cohomology class of the $i$th block of $e\mathcal F/(2\pi)$ is $(ep_i/\kappa)c_1(T^{1,0}h_i)$. For CP$^{m_i}$ this requires $ep_i(m_i+1)/\kappa\in\mathbb Z$. Two examples of unequal factors are:
+\begin{itemize}
+ \item For $D=8$, CP$^1\times$CP$^2$, $\alpha=1/3$, $\kappa=e=1$, $p_1=1,p_2=1/3$, the Chern integers are $(2,1)$. Ordinary compensation has $B=-17/15$, $\mathcal D=17/180$.
+ \item For $D=20$, CP$^1\times$CP$^8$, $\alpha=17/8$, $\kappa=e=1$, $p_1=4,p_2=5/3$, the Chern integers are $(8,15)$. The nonzero Weyl norm $\mathcal W^2=1376/153$ and $\mathcal F^2=688/9=4\alpha\mathcal W^2$ satisfy pointwise \eqref{S23:pair} with exactly $B=0$.
+\end{itemize}
+The latter is complete screening with both integer fluxes of one fixed Maxwell gauge field, not two fields with freely chosen independent charge units. A classical local screened $D=8$ check is also possible, but its distinct parameters are not claimed to fulfill both integer quantization conditions.
+
+\subsubsection*{Global regular example and thermodynamic degeneracy}
+As in section~\ref{sol:S22} take $\mu=\mathcal M(r_h)$, where
+\begin{equation}
+ \mathcal M(r)=r^{n+1}/\ell^2+Kr^{n-1}
+ +(\bar\alpha K^2+\mathcal D)r^{n-3}+q_er^{1-n}.
+\end{equation}
+For complete screening $\mathcal D=0,K>0$, there is at most one stationary mass minimum. Choose its outer root and $\Delta_\infty-4\bar\alpha q_e/r_h^{2n}>0$ for the regular entire exterior. More concretely, in the quantized $D=20$ example choose $\ell=100,r_h=10$, $q_e=r_h^{2n}/(2\ell^2)$, giving $\mu=159500000000000000/17$ and $T=281/(13440\pi)$. Here $\bar\alpha=578$, the entire exterior satisfies $\Delta\ge1633/2500>0$, and $\mathcal M'(r_h)>0$. The EF horizon crossing, smooth magnetic bundle, exterior time function and asymptotically locally AdS boundary follow from the exterior argument above.
+\subsection{Globally regular auxiliary forms for the known rotating charged metric}
+\label{sol:S32}
+The seven-dimensional rotating metric is known. The published auxiliary forms are singular on axes; the candidate here is the actual globally smooth pair of physical potentials in the same fixed action. This is a matter completion rather than a new metric.
+
+\subsubsection*{Fixed theory and the metric coefficient}
+We study the same fixed theory of \cite{arXiv2411_01795}, without adding couplings or equations:
+\begin{align}
+ I&=\frac{1}{16\pi G_7}\left[\int *1\left(R+30g^2-\frac14 F^2\right)
+       +\int A\wedge G_3\wedge\bar G_3\right],\\
+ F&=\dd A,\qquad G_3=\dd B,\qquad \bar G_3=\dd\bar B.
+\end{align}
+Both auxiliary potentials are real two-forms. For the orientation below, the original equations are
+\begin{align}
+ R_{\mu\nu}&=\tfrac12 F_{\mu\lambda}F_\nu{}^\lambda
+       -(\tfrac1{20}F^2+6g^2)g_{\mu\nu},\\
+ \dd *F&=G_3\wedge\bar G_3,\quad F\wedge G_3=F\wedge\bar G_3=0,\quad
+ \dd G_3=\dd\bar G_3=0.
+\end{align}
+The printed equations (2.4) and (2.7) of the preprint are inconsistent in a coefficient; the same occurs in the journal version, accessible from the \href{https://d-nb.info/1375913182/34}{German National Library}. Define the dimensionless Hopf form, using the original three azimuths of period $2\pi$, and its Reeb vector $Y$:
+\begin{align}
+ \eta=\sum_{i=1}^3\mu_i^2\dd\phi_i,\quad
+ Y=\sum_{i=1}^3\partial_{\phi_i},\qquad
+ \dd\eta=2J,\quad \mathrm{d}s^2_{S^5}=\eta^2+g_{\mathbb{CP}^2}.
+\end{align}
+Here the Fubini--Study metric has $\operatorname{Ric}=6g_{\mathbb{CP}^2}$ and $\operatorname{vol}_4=J^2/2$. Set $x=r^2$, $C=x+a^2$, $\Xi=1-a^2g^2>0$ and $\mathcal G=1+g^2x$. Retain the four radial functions of the article, but use $\omega=a\eta$ rather than $a\eta/\Xi$ in (2.4). The independently verified metric and Maxwell field are
+\begin{align}
+ \Delta&=C^3\mathcal G-Mx+2qa^2\mathcal G
+                           +q^2(2x+a^2)/C^2,\\
+ v_0&=(M-2q^2/C^2)/(C^2\Xi^2),\qquad
+ v_1=q/(C^2\Xi),\quad K=\dd t+a\eta,\\
+ \mathrm{d}s^2&=-\frac{\mathcal G}{\Xi}\dd t^2+\frac C\Xi(\eta^2+g_{\mathbb{CP}^2})+v_0 K^2\nonumber\\
+       &\quad+2a v_1\eta K+\frac{C^2}{4\Delta}\dd x^2,\\
+ A&=\phi K,\qquad \phi=\sqrt5\,q/(\Xi C^2).
+\end{align}
+The radial function requires the $(t,\eta)$ block to degenerate at $\Delta=0$. The corrected coefficient gives $\det h_{t,\eta}=-\Delta/(C^2\Xi^2)$; the printed coefficient does not. Moreover, the published electric current along $Y-a\partial_t$ lies in the kernel of $F$ only for the corrected $\omega$. Independent seven-dimensional coordinate Christoffel/Ricci calculations at the rational point $(x,a,q,M,g^2)=(2,1/4,1/8,3,1)$ give nine nonzero equation components for the printed metric, including
+\begin{equation}
+ \left(R_{tt}-\tfrac12 F_{t\lambda}F_t{}^\lambda+
+       (\tfrac1{20}F^2+6g^2)g_{tt}\right)_{\rm printed}
+       =\frac{6761476191577339401316825088}{885030468919002011119128924375}.
+\end{equation}
+With the correction all original components vanish exactly at this point and two further rational points (including negative charge and the flat limit). This restores the intended known geometry, not a new metric.
+
+\subsubsection*{Full-parameter gravitational equations and actual Maxwell source}
+Three polynomials make the radial functions simple ($b$ is the Hopf spatial coefficient):
+\begin{align}
+ P&=C^2\Delta,\quad B_0=\Xi C^5+a^2[(M+2q\Xi)C^2-2q^2],\\
+ W_0&=a[(M+q\Xi)C^2-2q^2],\\
+ ds^2&=-A_0\dd t^2+H_0\dd x^2+c\,g_{\mathbb{CP}^2}+b(\eta+w\dd t)^2,\\
+ A_0&=P/B_0,\quad H_0=C^4/(4P),\quad c=C/\Xi,\quad
+ b=B_0/(C^4\Xi^2),\quad w=W_0/B_0 .
+\end{align}
+The full gravitational equations can be checked without relying on the author's claim. Treat the last term as a spacelike circle over the six-dimensional base, with $\sigma=\frac12\log b$ and $\mathcal H=2J+w'\dd x\wedge\dd t$. In terms of the base Ricci tensor $\bar R_{ab}$, the seven-dimensional base projection is
+\begin{align}
+ R^{(7)}_{ab}&=\bar R_{ab}-\nabla_a\nabla_b\sigma-\partial_a\sigma\partial_b\sigma
+                     -\tfrac b2\mathcal H_{ac}\mathcal H_b{}^c,\\
+ R^{(7)}_{\hat\psi\hat\psi}&=-\nabla^2\sigma-(\partial\sigma)^2+
+                           \tfrac b4\mathcal H_{ab}\mathcal H^{ab},\\
+ R^{(7)}_{a\hat\psi}&=\tfrac{\sqrt b}{2}(\nabla^c\mathcal H_{ac}
+                                  +3\partial^c\sigma\,\mathcal H_{ac}).
+\end{align}
+With $\mathcal H$ and the transverse Ricci tensor, the five independent Ricci projections become rational functions. The Maxwell field in the orthogonal splitting is
+\begin{align}
+ F&=e\,\dd x\wedge\dd t+p\,\dd x\wedge(\eta+w\dd t)+2a\phi J,\\
+ e&=\phi'(1-aw),\qquad p=a\phi',\\
+ F^2&=2(-e^2/(A_0 H_0)+p^2/(bH_0))+16a^2\phi^2/c^2.
+\end{align}
+Using $C,\Xi,P,B_0$ as denominator factors, expanding numerators without parameter substitution gives identically zero residuals in all $tt,xx,\mathbb{CP}^2,\psi\psi,t\psi$ projections (exact replay supplied). The calculation also shows that any local four-dimensional Kähler base with the same Ricci tensor and Kähler form gives the same radial equations; global auxiliary fields and topology still require separate checks.
+
+Choose volume orientation $\dd t\wedge\dd x\wedge\eta\wedge\operatorname{vol}_4$; the density factor is $C^2/(2\Xi^3)$. The radial inverse block yields Hodge-dual coefficients $-U_t,U_\psi$ for $\eta\wedge\operatorname{vol}_4$ and $\dd t\wedge\operatorname{vol}_4$, respectively:
+\begin{align}
+ U_t&=\frac{4\sqrt5 q}{\Xi^3}(1+qa^2/C^3),\\
+ U_\psi&=-\frac{4\sqrt5 qa}{\Xi^3}(\mathcal G/C+q/C^3).
+\end{align}
+The Hodge dual of the transverse $2a\phi J$ also has a nonzero exterior derivative. Combining all terms gives the exact full source
+\begin{equation}\label{S32:eq:source}
+ \dd *F=\frac{12\sqrt5 q^2a}{\Xi^3 C^4}
+ \dd x\wedge K\wedge\operatorname{vol}_4 .
+\end{equation}
+Returning to $r$ recovers the printed current coefficient $24\sqrt5 q^2a/\rho^{12}$ in (2.7). Its singular auxiliary realization is unnecessary.
+
+\subsubsection*{A globally future-regular pair of physical fields}
+Take $a\ne0,q\ne0$. For the actual future horizon use incoming coordinates $\dd v=\dd t+\sqrt{H_0/A_0}\dd x$ and a common radial shift of the azimuths so that $\eta_{\rm old}+w\dd t=\eta_{\rm in}+w\dd v$. The metric and a regular Maxwell gauge are
+\begin{align}
+ ds^2&=-A_0\dd v^2+2\sqrt{A_0H_0}\dd v\dd x+
+          c\,g_{\mathbb{CP}^2}+b(\eta_{\rm in}+w\dd v)^2,\\
+ \sqrt{A_0H_0}&=C^2/(2\sqrt{B_0}),\qquad
+ A=\phi(\dd v+a\eta_{\rm in}).
+\end{align}
+The extra radial term in the old electromagnetic potential is a pure radial gauge term; it leaves $F$ unchanged. Henceforth $\eta$ is the Hopf form in the incoming chart. On the unit sphere in $\mathbb C^3$ define the genuinely global smooth form
+\begin{equation}
+ \Omega=\left.\iota_{\sum z_i\partial_{z_i}}
+                       (\dd z_1\wedge\dd z_2\wedge\dd z_3)\right|_{S^5}.
+\end{equation}
+It is Reeb-horizontal and has charge three: $\dd\Omega=3i\eta\wedge\Omega$, $J\wedge\Omega=0$. Set
+\begin{align}
+ P_2+iQ_2&=\exp(3iv/a)\Omega,\qquad \Theta=\dd v/a+\eta,\\
+ \dd P_2&=-3\Theta\wedge Q_2,\quad \dd Q_2=3\Theta\wedge P_2,\\
+ P_2^2&=Q_2^2=2\operatorname{vol}_4,\qquad
+ P_2\wedge Q_2=J\wedge P_2=J\wedge Q_2=0.
+\end{align}
+The identities can be checked at $z=(1,0,0)$, where $\Omega=\dd z_2\wedge\dd z_3$, and extended by the transitive $SU(3)$ action. Neither form has an angle-axis singularity. The required smooth global potentials are
+\begin{align}
+ B&=h P_2,\quad \bar B=-h Q_2,\qquad
+ h^2=\frac{2\sqrt5 q^2a^2}{3\Xi^3 C^3}.\\
+ G_3&=h'\dd x\wedge P_2-3h\Theta\wedge Q_2,\\
+ \bar G_3&=-h'\dd x\wedge Q_2-3h\Theta\wedge P_2.
+\end{align}
+Direct wedge multiplication gives
+\begin{align}
+ F\wedge G_3&=F\wedge\bar G_3=0,\qquad
+ G_3\wedge\bar G_3=-6(h^2)'\dd x\wedge\Theta\wedge\operatorname{vol}_4\\
+ &=\frac{12\sqrt5 q^2a}{\Xi^3 C^4}\dd x\wedge(\dd v+a\eta)
+                      \wedge\operatorname{vol}_4=\dd *F.
+\end{align}
+Both potentials decay as $r^{-3}$, are regular at all axes, and are smooth at any regular future horizon with $B_0>0,C>0$ at finite $v$. The time-dependent phase does not modify the only kinetic matter stress. The metric has the usual $a\to0$ limit; no uniform small-rotation expansion of these rapidly rotating phases is claimed.
+
+To prove an actual exterior rather than a local horizon alone, choose $g=1$, $a=1/4,q=1/8,x_h=1$. Solving $\Delta(x_h)=0$ gives $M=1455249/591872$. With $y=x-1$, the constant term of $P$ is zero and every coefficient of $y,\ldots,y^6$ is strictly positive; all coefficients of $B_0$ are strictly positive (exact arrays supplied). Hence for all $x>1$, $A_0,H_0,b,c>0$, and $t$ is a global time function with no exterior closed timelike curve or singularity. The compact $S^5$ outer horizon is simple and regular. The exterior is asymptotically AdS. Actual $w_h=488/989$, $\kappa=110755519/24294785>0$, and the area divided by unit-sphere volume is $989/675$. The incoming chart extends inside, where the radial causal inequality prevents outward crossing of the outer root.
+
+\subsubsection*{Obstruction to stationary inheritance on the bifurcate horizon}
+The auxiliary pair rotates by a global internal $SO(2)$ under $\partial_v$, rather than inheriting stationarity individually. A stronger bifurcate-horizon condition encounters a topological obstruction. We prove it for the fixed seven-dimensional nonextremal geometry with $aq\ne0$, $1-aw_h\ne0$, not for extremal or noninheriting configurations. Set $X=Y-a\partial_t$. Then $F$ has rank six in the exterior and $\iota_X F=0$. Contracting $F\wedge G_3=0$ gives $F\wedge\iota_X G_3=0$. The Lefschetz operator $\Lambda^2\to\Lambda^4$ on the six-dimensional symplectic quotient is invertible, so $\iota_XG_3=0$. Closure implies $\mathcal L_XG_3=0$. Likewise for the other field.
+
+Suppose both fields inherit $\chi=\partial_t-w_hY$ and extend smoothly across the bifurcation surface $\Sigma=S^5$. At $\Sigma$, $\chi=0$ and its linear action is a regular boost. A smooth invariant three-form therefore has only zero-boost-weight components:
+\begin{equation}
+ G_3=\gamma_3+\omega_N\wedge\beta_1,\qquad
+ F=f_N\omega_N+2a\phi_hJ,\qquad f_N\ne0.
+\end{equation}
+Here $\omega_N$ is the regular normal two-volume form. Since $X=(1-aw_h)Y$ is tangent to $\Sigma$ and the Killing fields commute, the tangential forms $\beta_1,\gamma_3$ are horizontal and Reeb invariant, hence descend to $\mathbb{CP}^2$. Primitivity forces $\gamma_3=-(2a\phi_h/f_N)J\wedge\beta_1$. The actual current in \eqref{S32:eq:source} remains a nowhere-zero normal volume times the base volume at bifurcation: in a corotating Kruskal chart the normal coefficient of $\dd x\wedge K$ is $(1-aw_h)\dd x\wedge\dd t$, with a smooth nonzero limit. Thus $G_3\wedge\bar G_3$ is nowhere zero, requiring a nowhere-zero $\beta_1$. But the Euler characteristic of compact $\mathbb{CP}^2$ is three, so such a one-form cannot exist (dualize it to a vector field and use Poincaré--Hopf). This is a contradiction.
+This does not exclude the future-regular noninheriting construction; it explains why the two regularity conditions must be distinguished.
+\subsection{Charged rotating auxiliary-form black holes on a non-round compact horizon}
+\label{sol:S33}
+The fixed auxiliary-form action and round-sphere parent are known. The non-round compact $T^{1,1}$ section and globally defined auxiliary-field patches are the explicit generalization. The auxiliary field does not inherit the metric stationarity, so a conventional equilibrium interpretation is not assumed. For the closest comparisons, see \cite{arXiv2411_01795,arXiv2509_02833}.
+
+\subsubsection*{Fixed theory and a new non-round compact angular section}
+The challenge of finding a non-round black hole is not only its radial metric but the regularity of all matter throughout the exterior and at rotation axes. We use the published classical theory of Deshpande--Lunin \cite{arXiv2411_01795}; Section~\ref{sol:S32} gives the corrected Hopf coefficient and the regular auxiliary realization. Here we change the actual geometry rather than the action:
+\begin{align}
+ I&=\frac{1}{16\pi G_7}\left[\int *1\left(R+30g^2-\frac14 F^2\right)
+                    +\int A\wedge G_3\wedge\bar G_3\right],\\
+ F&=\dd A,\quad G_3=\dd B,\quad\bar G_3=\dd\bar B,\qquad \Lambda=-15g^2<0 .
+\end{align}
+The complete original equations are
+\begin{align}
+ R_{\mu\nu}&=\frac12 F_{\mu\rho}F_\nu{}^\rho
+      -\left(\frac1{20}F^2+6g^2\right)g_{\mu\nu},\\
+ \dd *F&=G_3\wedge\bar G_3,\qquad F\wedge G_3=F\wedge\bar G_3=0,\qquad
+ \dd G_3=\dd\bar G_3=0.
+\end{align}
+The transverse Kähler base consists of two round spheres of sectional curvature six. Use the known compact conifold circle bundle $T^{1,1}$ \cite{arXivhep_th_9807080}:
+\begin{align}
+ h&=\tfrac16\sum_{i=1}^2(\dd\theta_i^2+\sin^2\theta_i\dd\varphi_i^2),\\
+ J&=-\tfrac16\sum_{i=1}^2\sin\theta_i\,\dd\theta_i\wedge\dd\varphi_i,\qquad
+ \eta=\tfrac13(\dd\psi+\cos\theta_1\dd\varphi_1+\cos\theta_2\dd\varphi_2),\\
+ \dd\eta&=2J,\quad \operatorname{Ric}(h)=6h,\qquad
+ ds^2_{T^{1,1}}=\eta^2+h,\quad Y=3\partial_\psi .
+\end{align}
+Both $\varphi_i$ have period $2\pi$, while $\psi$ has period $4\pi$, so the true period of $Y$ is $4\pi/3$. With normalized circle angle $\psi/2$, the connection has first Chern numbers $-1,-1$. In the north/south patches of either sphere, use $\psi_N=\psi+\varphi_i,\psi_S=\psi-\varphi_i$; their difference $2\varphi_i$ makes the axes smooth. The circle action is free. The total space is $S^2\times S^3$, with $\pi_1=0,H^2=\mathbb Z$, not a black string. The angular orientation is $\eta\wedge J^2/2$, and its unit-metric volume is $\mathcal V=16\pi^3/27$.
+
+\subsubsection*{Complete analytic metric and original equations}
+For independent parameters $a,q,M$, set $x=r^2$, $C=x+a^2$, $\Xi=1-a^2g^2>0$ and $\mathcal G=1+g^2x$. The radial functions in the very same fixed action are
+\begin{align}
+ \Delta&=C^3\mathcal G-Mx+2qa^2\mathcal G+q^2(2x+a^2)/C^2,\qquad
+ P=C^2\Delta,\\
+ B_0&=\Xi C^5+a^2[(M+2q\Xi)C^2-2q^2],\quad
+ W_0=a[(M+q\Xi)C^2-2q^2],\\
+ A_0&=P/B_0,\quad H_0=C^4/(4P),\quad
+ b=B_0/(C^4\Xi^2),\quad c=C/\Xi,\quad w=W_0/B_0 .
+\end{align}
+The complete metric and Maxwell potential are
+\begin{align}
+ ds^2&=-A_0\dd t^2+H_0\dd x^2+c\,h+b(\eta+w\dd t)^2,\\
+ A&=\phi(\dd t+a\eta),\qquad \phi=\sqrt5q/(\Xi C^2).
+\end{align}
+The corrected Hopf coefficient of the known spherical radial solution is $a\eta$ rather than $a\eta/\Xi$ (the printed JHEP Eq.\ (2.4) inconsistency verified in section~\ref{sol:S32}, not a parameter adjustment). Here $T^{1,1}$ is a genuinely different Riemannian geometry.
+
+For a complete verification, treat $b(\eta+w\dd t)^2$ as a spacelike fibre. With $\sigma=\frac12\log b$ and $\mathcal H=2J+w'\dd x\wedge\dd t$, the actual Ricci projections are
+\begin{align}
+ R_{ab}^{(7)}&=\bar R_{ab}-\nabla_a\nabla_b\sigma-\partial_a\sigma\partial_b\sigma
+                                    -\tfrac b2\mathcal H_{ac}\mathcal H_b{}^c,\\
+ R_{\hat\psi\hat\psi}^{(7)}&=-\nabla^2\sigma-(\partial\sigma)^2
+                                    +\tfrac b4\mathcal H_{ab}\mathcal H^{ab},\\
+ R_{a\hat\psi}^{(7)}&=\tfrac{\sqrt b}{2}
+                              (\nabla^c\mathcal H_{ac}+3\partial^c\sigma\,\mathcal H_{ac}).
+\end{align}
+These projections use only $\operatorname{Ric}(h)=6h,\nabla J=0,J_i{}^kJ_k{}^j=-\delta_i{}^j$. The unrestricted rational polynomial verification of section~\ref{sol:S32} applies exactly to the five projections. Independently, on the actual non-round equatorial chart, the direct coordinate jets of $h_{ij}=(1/6)\operatorname{diag}(1,\sin^2\theta_1,1,\sin^2\theta_2)$ and $\eta$ yield all $7\times7$ original Christoffel/Ricci equations. Three rational parameter points, including both charge signs in AdS and the flat limit, give exactly zero residual. The Hodge calculation uses $*_{h}J=J$ and yields
+\begin{equation}
+ \dd *F=\frac{12\sqrt5 q^2a}{\Xi^3 C^4}\,
+             \dd x\wedge(\dd t+a\eta)\wedge\frac{J^2}{2}.
+\end{equation}
+
+\subsubsection*{Actual global matter: axes, circle bundle and future horizon}
+The actual Maxwell current must be realized by legitimate full auxiliary fields, not just locally. Define the complex two-form on all of $T^{1,1}$:
+\begin{align}
+ u_i&=\dd\theta_i-i\sin\theta_i\,\dd\varphi_i,\qquad
+ \Omega=\tfrac16 e^{i\psi}u_1\wedge u_2,\\
+ \dd\Omega&=3i\eta\wedge\Omega,\qquad J\wedge\Omega=0,\quad \iota_Y\Omega=0 .
+\end{align}
+This expression must be checked at the axes as well: in the north patch $z_i=\tan(\theta_i/2)e^{i\varphi_i}$ one has $u_i=2e^{i\varphi_i}\dd\bar z_i/(1+|z_i|^2)$ and the phase cancels in $\psi_N=\psi+\varphi_i$; in the south patch $z_i'=\cot(\theta_i/2)e^{i\varphi_i}$ one has $u_i=-2e^{-i\varphi_i}\dd z_i'/(1+|z_i'|^2)$ and the phase cancels in $\psi_S$. The exact polar coefficients are smooth functions, the combined sphere patches are compatible, and $e^{i\psi}$ is single-valued under the $4\pi$ period. There is no external monopole sheet source.
+Use the regular future incoming chart $\dd v=\dd t+\sqrt{H_0/A_0}\dd x$, together with the common fibre shift so that $\eta_{\rm old}+w\dd t=\eta_{\rm in}+w\dd v$. The radial shift preserves the original circle period. Henceforth $\eta$ denotes the angular form in this chart. Then
+\begin{align}
+ ds^2&=-A_0\dd v^2+\frac{C^2}{\sqrt{B_0}}\dd v\dd x
+           +c\,h+b(\eta+w\dd v)^2,\qquad A=\phi(\dd v+a\eta),\\
+ U+iV&=e^{3iv/a}\Omega,\qquad \Theta=\dd v/a+\eta,\qquad
+ U^2=V^2=2\,\operatorname{vol}_4,\quad U\wedge V=0,\\
+ \mathfrak h^2&=\frac{2\sqrt5 q^2a^2}{3\Xi^3 C^3},\qquad
+ B=\mathfrak h U,\qquad\bar B=-\mathfrak h V.
+\end{align}
+Both potentials are global real two-forms. Thus the required $G_3=\dd B,\bar G_3=\dd\bar B$ are globally exact; no additional gerbe-flux sector need be assumed. The original equations follow directly:
+\begin{align}
+ G_3&=\mathfrak h'\dd x\wedge U-3\mathfrak h\Theta\wedge V,\quad
+ \bar G_3=-\mathfrak h'\dd x\wedge V-3\mathfrak h\Theta\wedge U,\\
+ F\wedge G_3&=F\wedge\bar G_3=0,\qquad
+ G_3\wedge\bar G_3=-6(\mathfrak h^2)'\dd x\wedge\Theta\wedge\operatorname{vol}_4
+                      =\dd *F.
+\end{align}
+Both potentials decay as $r^{-3}$ and all components and local derivatives are regular in the incoming chart for finite $v,C>0,B_0>0$. They do not separately inherit $\partial_v$ or the horizon generator, but rotate under a global internal $SO(2)$. The kinetic Maxwell stress and stationary metric remain invariant. The black-hole geometry and stationary stress are genuine; the noninheriting fields should not be confused with a conventional all-field stationary Euclidean saddle.
+
+\subsubsection*{Global existence for the full stated parameter domain}
+Fix $g>0$, any $0<|ag|<1$ and $q>0$. Solve the actual horizon equation for its mass parameter:
+\begin{align}
+ M_h(x)&=g^2 C^3+C^3/x+2qa^2(g^2+1/x)
+                           +q^2(1/(x C)+1/C^2),\\
+ M_h''(x)&=6g^2 C+2+2a^6/x^3+4qa^2/x^3\nonumber\\
+ &\quad +q^2\left(\frac2{x^3 C}+\frac2{x^2 C^2}
+                               +\frac2{x C^3}+\frac6{C^4}\right)>0.
+\end{align}
+Since $M_h\to+\infty$ at both ends and its derivative has opposite limits, it has a unique global minimum $M_e=M_h(x_e)$ where $M_h'(x_e)=0$. For any $M>M_e$ there is a unique outer root $x_h>x_e$; at $M=M_e$ it is a true double root. Use the actual polynomial
+\begin{align}
+ P(x)&=C^2 x[M_h(x)-M]>0\qquad (x>x_h),\\
+ B_0(x_h)&=(C_h^3+qa^2)^2/x_h>0,\\
+ B_0'&=5\Xi C^4+2a^2(M+2q\Xi)C>0 .
+\end{align}
+Thus $A_0,H_0,b,c>0$ throughout the whole exterior; there is no missing or glued region. The covector $\dd t$ is timelike, so $t$ is a global time function, excluding closed timelike curves. Since $C,B_0>0$ and the compact circle bundle is smooth, all curvature is finite. The future-chart section is nondegenerate. Causal curves obey $\dd x/\dd v\le A_0\sqrt{B_0}/C^2$. Outward crossing from the simple-root interior is impossible; for the double root, approaching from inside takes infinite $v$. From every exterior point an outgoing radial null ray, with adapted fibre motion, reaches the boundary. This is an actual event horizon rather than a coordinate root. No brane and no exterior singularity.
+
+For example take $g=1,a=1/4,x_h=1$. The nonextremal choice is $q=1/8,M=1455249/591872$; the extremal equation $M_h'(1)=0$ gives
+\begin{align}
+ q_e&=-\frac{4913}{274688}+\frac{289\sqrt{90083}}{68672}
+       \simeq1.24521958178521,\\ 
+ M_e&=\frac{1081344q_e^2+147968q_e+1419857}{591872}.
+\end{align}
+In this extremal example the constant and linear coefficients of $P(1+y)$ vanish exactly and the others are positive; all coefficients of $B_0(1+y)$ are positive, proved with $300<\sqrt{90083}<301$. This is a true $T=0$ double root, not a numerical near-extremal or merely local solution. Generally, $P\simeq p_2(x-x_e)^2$ with $p_2=C_e^2 x_eM_h''(x_e)/2>0$. The metric near horizon contains a fibred AdS$_2$ with $L_2^2=C_e^4/(4p_2)$; here $L_2^2\simeq0.02328787430925875$. The full incoming fields are smooth but the rotating auxiliary phases need not admit an independent homogeneous near-horizon scaling limit. We claim the geometric near-horizon limit and corresponding Maxwell limit, not symmetry enhancement of all auxiliary fields.
+
+\subsubsection*{Non-round curvature invariants and the conformal boundary}
+This is not a coordinate change or a different period of the known round-sphere solution. At the same $b,c$ (same physical section scales), the actual transverse Riemann-squared invariants are $192$ for $\mathbb{CP}^2$ and $288$ for $\mathbb{CP}^1\times\mathbb{CP}^1$. The actual O'Neill tensor of $h_H=c\,h+b\eta^2$ yields
+\begin{align}
+ |\mathrm{Riem}(h_H)|^2_{\mathbb{CP}^2}
+    &=\frac{8(17b^2-36bc+24c^2)}{c^4},\\
+ |\mathrm{Riem}(h_H)|^2_{T^{1,1}}
+    &=|\mathrm{Riem}(h_H)|^2_{\mathbb{CP}^2}+\frac{96}{c^2}.
+\end{align}
+Their Ricci eigenvalues coincide (four $6/c-2b/c^2$ and one $4b/c^2$), explaining why the equations agree although the geometry does not. The replay reconstructs each original angular Riemann component. Stronger still is a boundary difference that cannot be removed by parameter adjustment. A convenient conformal representative is
+\begin{equation}
+ -g^2\dd t^2+ds^2_{T^{1,1}} .
+\end{equation}
+The unit $T^{1,1}$ has $|\mathrm{Riem}|^2=136$; its six-dimensional time-product Weyl square is $136-40=96$, whereas the round-sphere time product has zero Weyl tensor. Weyl vanishing does not depend on coordinates or conformal representative. Thus no global or asymptotic equivalence to the old spherical solution is possible. The bulk approaches AdS curvature, hence it is ALAdS rather than global round-boundary AdS. The boundary $S^2\times S^3$ itself is a fixed source.

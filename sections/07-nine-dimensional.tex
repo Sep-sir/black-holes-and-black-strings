@@ -1,0 +1,103 @@
+\section{Nine-dimensional solutions}
+\subsection{Gauss--Bonnet--Yang--Mills black holes with a squashed seven-sphere}
+\label{sol:R114}
+The Jensen horizon and angular non-Abelian connection are known. The full nine-dimensional stress balance, rather than a new angular instanton or radial square root, is the configuration distinguished here. The restricted perturbation analysis does not establish all-mode stability. For the closest comparisons, see \cite{arXiv0908_0663,arXiv2303_00139}.
+
+\subsubsection*{Fixed theory and geometry}\label{R114:s:act}
+We seek a complete nine-dimensional exterior without a membrane. We use Lorentzian signature \((-+\cdots+)\), positive sectional curvature on the unit round sphere, and \(\Lambda=-28/L^2\). The action is
+\begin{align}
+ I_{\rm bulk}&=\frac1{16\pi G_9}\int d^9x\sqrt{-g}\left[
+ R+\frac{56}{L^2}+\alpha\mathcal L_2-\frac{\zeta}{4}\langle F_{\mu\nu},F^{\mu\nu}\rangle\right],\label{R114:e:act}\\
+ \mathcal L_2&= R^2-4R_{\mu\nu}R^{\mu\nu}+R_{\mu\nu\rho\sigma}R^{\mu\nu\rho\sigma}.\notag
+\end{align}
+Here \(\zeta>0\), both \(\zeta\) and \(\alpha\) have units of length squared, \([T_i,T_j]=2\epsilon_{ijk}T_k\), \(\langle T_i,T_j\rangle=\delta_{ij}\), and \(F=d\mathcal A+\mathcal A\wedge\mathcal A\). There is no torsion or Chern--Simons term. With \(\mathcal T_{\mu\nu}=\langle F_{\mu\rho},F_\nu{}^\rho\rangle-\tfrac14g_{\mu\nu}\langle F,F\rangle\), variation gives
+\begin{align}\label{R114:e:eqs}
+ E_{\mu\nu}&=G_{\mu\nu}-28L^{-2}g_{\mu\nu}+\alpha H_{\mu\nu}
+             -\tfrac{\zeta}{2}\mathcal T_{\mu\nu}=0,\qquad D_\mu F^{\mu\nu}=0,\\
+ H_{\mu\nu}&=2\big(RR_{\mu\nu}-2R_{\mu\rho}R_\nu{}^\rho
+       -2R^{\rho\sigma}R_{\mu\rho\nu\sigma}
+       +R_{\mu}{}^{\rho\sigma\lambda}R_{\nu\rho\sigma\lambda}\big)
+       -\tfrac12g_{\mu\nu}\mathcal L_2 .\notag
+\end{align}
+
+Write \(S^7\) as unit quaternionic columns \(q\in\mathbb H^2\), with global Hopf connection \(\eta=\operatorname{Im}(q^\dagger dq)\). Put \(g_{\mathrm H}=|dq|^2-\sum_i\eta_i^2\) and \(\gamma_s=g_{\mathrm H}+s^2\sum_i\eta_i^2\). The horizontal and vertical dimensions are four and three. The angular metric is \(\gamma=\gamma_{1/\sqrt5}\), with its ordinary smooth global periods.
+\begin{equation}\label{R114:e:ans}
+ ds^2=-f(r)dt^2+\frac{dr^2}{f(r)}+r^2\gamma,\qquad
+ \mathcal A=a\,\eta,\qquad {\rm Ric}(\gamma)=6\kappa\gamma,\qquad
+ \kappa=\frac95,\quad V_\gamma=\frac{\pi^4}{15\sqrt5}.
+\end{equation}
+
+\subsubsection*{Original angular equations: non-Abelian stress balance}\label{R114:s:balance}
+\paragraph{Angular curvature.}
+At \(q=(1,0)\), use the \(\mathfrak{sp}(2)\) matrices \(A_u=\mathrm{diag}(u,0)\), \(B_u=\mathrm{diag}(0,u)\), and \(X_z=\bigl(\begin{smallmatrix}0&-\bar z\\ z&0\end{smallmatrix}\bigr)\) with imaginary \(u\) and \(z\in\mathbb H\). The \(B\)'s generate the isotropy and \(A_i/s,X_z\) are unit tangent vectors. The brackets include
+\[
+ [A_u,X_z]=X_{-zu},\quad [B_u,X_z]=X_{uz},\qquad
+ [X_z,X_w]=A_{-\bar zw+\bar wz}+B_{-z\bar w+w\bar z}.
+\]
+The Koszul--Nomizu operator \(\Lambda_XY\) gives the curvature from the tangent and isotropy projections \(\mathfrak m,\mathfrak h\):
+\begin{align*}
+ 2\langle\Lambda_XY,Z\rangle
+ &=\langle[X,Y]_{\mathfrak m},Z\rangle
+   +\langle[Z,X]_{\mathfrak m},Y\rangle+\langle X,[Z,Y]_{\mathfrak m}\rangle,\\
+ R(X,Y)&=[\Lambda_X,\Lambda_Y]-\Lambda_{[X,Y]_{\mathfrak m}}
+                        -{\rm ad}_{[X,Y]_{\mathfrak h}} .
+\end{align*}
+This yields \({\rm Ric}_{\mathrm V}=2/s^2+4s^2\) and \({\rm Ric}_{\mathrm H}=12-6s^2\). They equal \(54/5\) at \(s^2=1/5\), with sectional curvatures \(5,1/5,17/5\) for the \(VV,VH,HH\) frame planes. The Lovelock split requires the full Weyl tensor, not just those sections. For \(\mathcal W_i{}^j=W_{iklm}W^{jklm}\) one gets
+\begin{equation}\label{R114:e:W}
+ \mathcal W_{\rm V}=\frac{2304}{25},\qquad
+ \mathcal W_{\rm H}=\frac{1344}{25},\qquad
+ W^2=\frac{12288}{25},\qquad \Delta\mathcal W=\frac{192}{5}.
+\end{equation}
+An independent implementation of Ekhammar--Nilsson Eq.~(C.3), rescaled from their \(4\gamma\) and aligned by a horizontal-frame reflection, agrees on all \(7^4=2401\) components \cite{arXiv2105_05229}.
+
+\paragraph{The Yang--Mills equation.}
+Write \(d\eta+\eta\wedge\eta=2\sum_i\omega_iT_i\), where \(\omega_i\) are unit-horizontal quaternionic two-forms of form norm squared \(2\). Then \(F^i_{\mathrm H}=2a\omega_i\), \(F^i_{\mathrm V}=2a(a-1)\eta_j\wedge\eta_k\) for cyclic \((i,j,k)\), with no mixed components. Let \(U=F_{ij}F^{ij}\) and \(M_i{}^j=\langle F_{ik},F^{jk}\rangle\) in \(\gamma_s\).
+\begin{equation}\label{R114:e:U}
+ U=48a^2+\frac{24a^2(a-1)^2}{s^4},\qquad
+ M_{\mathrm V}=\frac{8a^2(a-1)^2}{s^4},\quad M_{\mathrm H}=12a^2.
+\end{equation}
+The time and radial YM equations vanish. Direct covariant differentiation gives only a vertical residual, with coefficient \(-4a[2s^4+(a-1)(2a-1)]/s^3=-s\,\partial_a U/12\) multiplying \(T_{\hat j}\); the spacetime equation adds only a common radial power. This is not a truncation check by reduced variation alone. Both nonzero Jensen roots \(a=3/5,9/10\) are genuine; \(F_{\rm V}\ne0\) excludes a basic curvature pulled back from \(S^4\).
+
+\paragraph{Coupling selection.}
+Let \(g_*=(\kappa-f)/r^2\). In orthonormal components the angular curvature is \(g_*\,\delta_{ij}^{kl}+r^{-2}W_{ij}{}^{kl}\), the mixed sections have \(v=-f'/(2r)\), and the base section is \(-f''/2\). Weyl trace-freeness eliminates cross terms. The original tensor gives \(H^t{}_t=H^r{}_r=-420g_*(g_*+v)-W^2/(2r^4)\) and \(H^{\mathrm V}{}_{\mathrm V}-H^{\mathrm H}{}_{\mathrm H}=2\,\Delta\mathcal W/r^4\). The ordinary Riemann contraction and generalized-delta routes agree on all nine diagonal components; mixed components vanish. Hence
+\begin{equation}\label{R114:e:canc}
+ E^{\mathrm V}{}_{\mathrm V}-E^{\mathrm H}{}_{\mathrm H}
+ =r^{-4}\big(2\alpha\Delta\mathcal W-\tfrac{\zeta}{2}\Delta M\big)=0 .
+\end{equation}
+\begin{center}\small
+\begin{tabular}{ccccc}
+\toprule
+ \(a\) & \(U\) & \(\Delta M\) & \(\zeta/\alpha\) & \(\mathcal C/\alpha\)\\
+\midrule
+ \(9/10\) & \(2187/50\) & \(-81/10\) & \(-512/27\) & \(-624/25\)\\
+ \(3/5\) & \(1296/25\) & \(36/5\) & \(64/3\) & \(-192/25\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+The first row has \(\alpha<0\), the second has \(\alpha>0\). They are two different fixed coupling loci, not a change of couplings as the horizon radius varies. The first row is the main case. The next section defines \(\mathcal C\).
+
+\subsubsection*{Closed form and full exterior}\label{R114:s:ext}
+Using \(\mathcal T^t{}_t=-U/(4r^4)\), isolate the radial derivative in the \(tt\) equation of \eqref{R114:e:eqs}:
+\begin{align}
+ P(g)&=g+30\alpha g^2+L^{-2},&
+ \mathcal C&=\frac{\zeta U/4-\alpha W^2}{28},\notag\\
+ E^t{}_t&=-\frac{7}{2r^7}\frac{d}{dr}
+         \left[r^8 P(g_*)-\mathcal C r^4\right],&
+ P(g_*)&=\frac{\mu}{r^8}+\frac{\mathcal C}{r^4} .\label{R114:e:Wheeler}
+\end{align}
+Once YM holds, \(\nabla_\mu E^\mu{}_r=0\). The equal base components give \((E^r{}_r)'+[7E^r{}_r-3E^{\rm V}{}_{\rm V}-4E^{\rm H}{}_{\rm H}]/r=0\). Thus the remaining angular trace vanishes when both the radial equation and \eqref{R114:e:canc} hold. The archive also verifies the original nine components directly.
+\begin{equation}\label{R114:e:f}
+ f=\kappa-r^2\frac{-1+\sqrt{\mathcal D}}{60\alpha},\qquad
+ \mathcal D=1-\frac{120\alpha}{L^2}
+             +120\alpha\left(\frac{\mu}{r^8}+\frac{\mathcal C}{r^4}\right),
+ \qquad P'(g_*)=\sqrt{\mathcal D}.
+\end{equation}
+
+For the negative-\(\alpha\) branch put \(\epsilon=-\alpha>0,\ c=624/25,\ \chi=30\kappa^2+c=3054/25\). Take \(r_h>\sqrt{60\kappa\epsilon}\) and set
+\[
+ \mathcal C=c\epsilon,\qquad \mu=\mathcal H(r_h),\qquad
+ \mathcal H(r)=r^8/L^2+\kappa r^6-\chi\epsilon r^4.
+\]
+Here \(\kappa r_h^2-\chi\epsilon\ge(30\kappa^2-c)\epsilon>0\), so \(\mu>0\). Likewise \(6\kappa r^2-4\chi\epsilon>0\) gives \(\mathcal H'(r)>0\). The increasing \(\mathcal D(r)\) is bounded below by its positive horizon value \((1-60\kappa\epsilon/r_h^2)^2\). Since \(P(\kappa/r^2)-P(g_*)=[\mathcal H(r)-\mu]/r^8>0\) on the increasing branch, \(f>0\) throughout the exterior. The simple root has \(f'(r_h)=\mathcal H'(r_h)/(r_h^6P'(g_*(r_h)))>0\). Ingoing coordinates give \(ds^2=-f\,dv_{\rm EF}^2+2dv_{\rm EF}dr+r^2\gamma\) with the same smooth angular connection; future outgoing causal curves just inside cannot cross out through this surface. The lower endpoint \(P'=0\) is not a regular extremal black hole.
+
+In the reference theory \(\epsilon=L^2/1000\), \(\zeta/L^2=64/3375\), hence \(P'\ge0.892\) for \(r_h\ge L\). The boundary data are \(\overline h=-dt^2/\ell^2+\gamma\) and \(\mathcal A_{(0)}=a\eta\), where \(\ell^{-2}=-g_*(\infty)=2/[L^2(1+\sqrt{1+120\epsilon/L^2})]\). At these fixed sources and couplings, only \(\mu\) varies continuously. The solution is asymptotically locally AdS, not global AdS with a round boundary, and carries neither electric charge nor a tunable magnetic charge. The positive-\(\alpha\) branch also has regular examples: for \(\alpha/L^2=10^{-3}\), \(r_h\ge L\), \(\mathcal H_+(r)=r^8/L^2+\kappa r^6+(30\kappa^2+192/25)\alpha r^4\) increases and \(\mathcal D\ge0.8790784\).
